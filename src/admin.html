@@ -1,0 +1,2100 @@
+<!DOCTYPE html>
+<html lang="sl" data-opening><head>
+<meta charset="utf-8">
+<style>
+  html { background: #0D1B24; }
+  x-dc { display: none !important; }
+  html[data-opening], html[data-opening] body { background: #0D1B24 !important; }
+  html[data-opening] #dc-root { visibility: hidden; }
+</style>
+<title>Mr. Keramika – Administracija</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="3d1dadec-31ae-4621-a9cc-577c2b62d90d"></script>
+
+
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<style>/* cyrillic-ext */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("dc1fe193-ad6e-4aaa-bdfe-947c5e320eab") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("59ac4bbd-4b73-43be-97e4-8876dc5b2839") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("a4038f82-d8ac-4a58-85d5-34b3fe23a52b") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("a3af04e4-deee-4c0d-a6f6-64b8269967b2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("bebe576a-2719-414f-95d0-e13a19895257") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("dc1fe193-ad6e-4aaa-bdfe-947c5e320eab") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("59ac4bbd-4b73-43be-97e4-8876dc5b2839") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("a4038f82-d8ac-4a58-85d5-34b3fe23a52b") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("a3af04e4-deee-4c0d-a6f6-64b8269967b2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("bebe576a-2719-414f-95d0-e13a19895257") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("dc1fe193-ad6e-4aaa-bdfe-947c5e320eab") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("59ac4bbd-4b73-43be-97e4-8876dc5b2839") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("a4038f82-d8ac-4a58-85d5-34b3fe23a52b") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("a3af04e4-deee-4c0d-a6f6-64b8269967b2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("bebe576a-2719-414f-95d0-e13a19895257") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("dc1fe193-ad6e-4aaa-bdfe-947c5e320eab") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("59ac4bbd-4b73-43be-97e4-8876dc5b2839") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("a4038f82-d8ac-4a58-85d5-34b3fe23a52b") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("a3af04e4-deee-4c0d-a6f6-64b8269967b2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("bebe576a-2719-414f-95d0-e13a19895257") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("dc1fe193-ad6e-4aaa-bdfe-947c5e320eab") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("59ac4bbd-4b73-43be-97e4-8876dc5b2839") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("a4038f82-d8ac-4a58-85d5-34b3fe23a52b") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("a3af04e4-deee-4c0d-a6f6-64b8269967b2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("bebe576a-2719-414f-95d0-e13a19895257") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<script src="06805faa-bc76-44f5-a5d2-b6e1f17ca209"></script>
+<link rel="icon" type="image/png" href="d065185c-b326-4944-b48c-e448c24bb994">
+<style>
+html,body{margin:0;padding:0;background:#E4E7EA}
+body{font-family:'Montserrat',system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:var(--tx,#0D1B24)}
+a{color:var(--ok,#006E8E);text-decoration:none}
+a:hover{color:#0097C1}
+*{box-sizing:border-box}
+button,input,select,textarea{font-family:inherit}
+:focus-visible{outline:3px solid #00C2E6;outline-offset:2px}
+.admin-languages{display:inline-flex;flex-shrink:0;border:1px solid #00C2E6;border-radius:999px;overflow:hidden;background:#0D1B24}
+.admin-languages button{min-width:44px;min-height:36px;padding:0 10px;border:0;background:transparent;color:#fff;font-size:13px;font-weight:700;cursor:pointer}
+.admin-languages button[aria-pressed=true]{background:#00C2E6;color:#0D1B24}
+.admin-languages button:focus-visible{outline:2px solid #fff;outline-offset:-4px}
+.admin-copy-sample{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--mt);font-weight:500}
+.admin-copy-group{border-top:1px solid var(--ln,#E1E5E8);padding-top:10px}
+.admin-copy-group summary{cursor:pointer;font-weight:700;font-size:14px}
+.admin-unsaved{display:inline-block;width:8px;height:8px;border-radius:50%;background:#F5B83D;flex:none}
+.admin-storage-warning{border:1px solid var(--danger);margin-bottom:14px}
+.admin-photo-target[data-dragging=true]{outline:2px solid var(--ok);outline-offset:2px}
+.admin-preview-strip{position:relative}
+.admin-preview-strip[data-sticky=true]{position:sticky;top:0}
+.admin-photo-target{display:grid;gap:8px;padding:14px;border:1px dashed #0097C1;border-radius:6px}
+.admin-photo-target input{max-width:100%;font-size:13px}
+.admin-project-photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:12px;margin-top:14px}
+.admin-photo-action{justify-self:start;border:0;padding:4px 0;background:none;color:var(--ok,#006E8E);font-size:12px;font-weight:700;cursor:pointer}
+
+.admin-page-title:focus{outline:none}
+.admin-intro{margin:0 0 18px;color:var(--mt);line-height:1.6;max-width:68ch}
+.admin-tasks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.admin-task{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;min-height:108px;text-align:start;background:var(--sf);color:var(--tx);border:1px solid var(--ln);border-radius:12px;padding:16px;cursor:pointer}
+.admin-task:hover,.admin-task:focus-visible{border-color:var(--ok);background:var(--hv)}
+.admin-task[data-primary=true]{border-color:var(--ok);background:var(--sel)}
+.admin-task-icon,.admin-step{display:grid;place-items:center;background:#DDF6FB;color:#06465B;border-radius:9px;width:44px;height:44px;font-weight:800}
+.admin-task-copy{display:grid;gap:4px;overflow-wrap:anywhere}
+.admin-task-copy strong{font-size:16px}
+.admin-task-copy small,.admin-muted{color:var(--mt);font-size:14px;line-height:1.5}
+.admin-task-arrow{font-size:20px;color:var(--ok)}
+.admin-panel{min-width:0;background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:clamp(14px,2.4cqi,24px);display:grid;gap:14px}
+.admin-panel-title{font-size:19px;margin:0;font-weight:750}
+.admin-panel p,.admin-savebar p{margin:0}
+.admin-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.admin-button,.admin-pill{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:9px 14px;border-radius:8px;font-weight:700;font-size:14px;cursor:pointer;line-height:1.35;text-align:center}
+.admin-button{border:1px solid var(--inb);background:var(--sf);color:var(--tx)}
+.admin-button:hover,.admin-pill:hover{border-color:var(--ok);background:var(--hv)}
+.admin-button-primary{background:#00C2E6;border-color:#00C2E6;color:#0D1B24}
+.admin-button-primary:hover{background:#42D8F4;border-color:#42D8F4}
+.admin-button:disabled,.admin-pick:has(input:disabled){cursor:default;opacity:.53}
+.admin-button-danger{color:var(--danger);border-color:var(--ln)}
+.admin-pick{position:relative}
+.admin-pick input{position:absolute;opacity:0;width:1px;height:1px}
+.admin-pick:focus-within{outline:3px solid #00C2E6;outline-offset:2px}
+.admin-settings-nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.admin-pill{border:1px solid var(--inb);background:var(--sf);color:var(--tx)}
+.admin-pill[aria-pressed=true]{border-color:var(--ok);background:var(--sel);color:var(--ok)}
+.admin-editor{display:grid;gap:14px;max-width:900px}
+.admin-step-title{display:flex;align-items:center;gap:12px;margin:0}
+.admin-step{width:32px;height:32px;border-radius:50%;flex:none;font-size:15px}
+.admin-savebar{position:sticky;bottom:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:8px 14px;flex-wrap:wrap;background:var(--sf);border:1px solid var(--ln);border-radius:10px;padding:10px 12px;margin-top:14px;box-shadow:0 -6px 18px rgba(15,37,48,.08)}
+.admin-savebar .admin-button-primary{min-width:132px}
+.admin-editor .admin-savebar{margin-top:0}
+.admin-status{color:var(--mt);font-size:13px;font-weight:650}
+.admin-status[data-dirty=true]{color:var(--warn)}
+.admin-error{font-size:14px;font-weight:700;color:var(--danger)}
+.admin-media-list{display:grid;gap:10px}
+.admin-media-row{display:grid;grid-template-columns:minmax(90px,165px) minmax(0,1fr);gap:12px;align-items:center;border-top:1px solid var(--ln);padding:12px 0 0;min-width:0}
+.admin-media-thumb{display:grid;place-items:center;aspect-ratio:4/3;background:var(--hv);border:1px solid var(--ln);border-radius:7px;overflow:hidden;color:var(--mt);padding:6px;font-size:12px;text-align:center}
+.admin-media-thumb img{width:100%;height:100%;object-fit:contain}
+.admin-media-row h3{margin:0 0 8px;font-size:15px}
+.admin-copy-group summary{padding:6px 0;min-height:36px}
+.admin-photo-target{margin:0;padding:14px;background:var(--hv)}
+.admin-photo-action{padding:8px 3px;min-height:38px;text-align:start}
+.admin-preflight{border:1px solid var(--ln);background:var(--sf);border-radius:10px;padding:14px;margin-top:18px}
+.admin-preflight summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--mt)}
+.admin-main-nav button[aria-current=page]{box-shadow:inset 3px 0 0 #00C2E6}
+.admin-mobile-nav button[aria-current=page]{box-shadow:inset 0 2px 0 #00C2E6}
+@container (max-width:700px){
+  .admin-tasks{grid-template-columns:minmax(0,1fr)}
+  .admin-task{min-height:80px}
+}
+@container (max-width:899px){
+  .admin-savebar{bottom:66px}
+  .admin-savebar > div.admin-controls{width:100%}
+  .admin-savebar > div.admin-controls > .admin-button{min-width:0;flex:1}
+}
+@container (max-width:420px){
+  .admin-media-row{grid-template-columns:minmax(72px,94px) minmax(0,1fr)}
+  .admin-task{padding:12px;gap:10px}
+  .admin-settings-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@keyframes mrkShimmer{from{background-position:200% 0}to{background-position:-200% 0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</helmet>
+
+<div ref="{{ stripRef }}" class="admin-preview-strip" data-sticky="{{ isDesktop }}" style="background:#162A36;color:#E3F0F4;font-size:12px;padding:8px 16px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:center;z-index:60">
+  <span style="font-weight:800;letter-spacing:.12em;background:#244956;color:#EDF7FA;padding:3px 8px;border-radius:3px">{{ t.prototype }}</span>
+  <span>{{ t.sampleNotice }}</span>
+  <div role="group" aria-label="{{ t.preview }}">
+    <div style="display:flex;gap:2px;background:#0D1B24;border-radius:4px;padding:2px">
+      <sc-for list="{{ viewOpts }}" as="o" hint-placeholder-count="2">
+        <button sc-camel-on-click="{{ o.onClick }}" style="border:0;cursor:pointer;font-size:12px;font-weight:600;padding:5px 9px;border-radius:3px;background:{{ o.bg }};color:{{ o.fg }}">{{ o.label }}</button>
+      </sc-for>
+    </div>
+  </div>
+  <div class="admin-languages" role="group" aria-label="{{ t.interfaceLanguage }}">
+    <sc-for list="{{ interfaceLanguages }}" as="language">
+      <button type="button" sc-camel-on-click="{{ language.onClick }}" aria-pressed="{{ language.active }}" aria-label="{{ language.name }}" lang="{{ language.code }}">{{ language.label }}</button>
+    </sc-for>
+  </div>
+  <a href="#" sc-camel-on-click="{{ toWeb }}" style="color:#EDF7FA;text-decoration:underline">← {{ t.previewWeb }}</a>
+</div>
+
+<div ref="{{ rootRef }}" style="--sf:{{ th.sf }};--bg:{{ th.bg }};--hv:{{ th.hv }};--sel:{{ th.sel }};--ln:{{ th.ln }};--ln2:{{ th.ln2 }};--inb:{{ th.inb }};--mt:{{ th.mt }};--tx:{{ th.tx }};--ok:{{ th.ok }};--warn:{{ th.warn }};--danger:{{ th.danger }};color-scheme:{{ th.scheme }};color:var(--tx,#0D1B24);container-type:inline-size;margin:0 auto;max-width:{{ frameMax }};min-height:calc(100vh - var(--admin-strip,40px));background:var(--bg,#F1F1F1);display:grid;grid-template-columns:{{ shellCols }};position:relative">
+
+<sc-if value="{{ loggedOut }}" hint-placeholder-val="{{ false }}">
+  <div style="min-height:calc(100vh - var(--admin-strip,40px));background-color:var(--tx,#0D1B24);background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:64px 64px;display:flex;align-items:center;justify-content:center;padding:24px 16px;position:relative;overflow:hidden">
+    <div aria-hidden="true" style="position:absolute;top:-10%;right:12%;width:44px;height:120%;background:#00C2E6;transform:skewX(-28deg)"></div>
+    <div aria-hidden="true" style="position:absolute;top:-10%;right:calc(12% - 36px);width:12px;height:120%;background:#0097C1;transform:skewX(-28deg)"></div>
+    <section style="position:relative;width:100%;max-width:400px;background:var(--sf,#FFFFFF);border-radius:10px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.35)">
+      <div style="background:#0D1B24;padding:24px;display:flex;justify-content:center;border-bottom:4px solid #00C2E6">
+        <img sc-camel-src="{{ logoSrc }}" alt="Mr. Keramika – Roman Urek s.p." style="height:96px;width:auto;display:block">
+      </div>
+      <div style="padding:28px;display:flex;flex-direction:column;gap:16px">
+        <h1 style="font-size:22px;font-weight:800;margin:0">{{ t.loginHeading }}</h1>
+        <p style="margin:0;line-height:1.5;color:var(--mt,#4A5862)">{{ t.sampleLogin }}</p>
+        <button type="button" sc-camel-on-click="{{ openDemo }}" disabled="{{ siteSaveDisabled }}" style="border:0;cursor:pointer;background:#00C2E6;color:#0D1B24;font-weight:700;font-size:16px;padding:15px;border-radius:6px;min-height:52px" style-hover="background:#33D1EE">{{ t.signIn }}</button>
+      </div>
+    </section>
+  </div>
+</sc-if>
+
+<sc-if value="{{ loggedIn }}" hint-placeholder-val="{{ true }}">
+<sc-if value="{{ isDesktop }}" hint-placeholder-val="{{ true }}">
+  <aside style="background:#0D1B24;color:#FFFFFF;display:flex;flex-direction:column;position:sticky;top:var(--admin-strip,40px);height:calc(100vh - var(--admin-strip,40px));overflow:auto;padding:20px 14px">
+    <div style="padding:4px 8px 20px;border-bottom:1px solid #1E313C;display:flex;align-items:center;gap:12px">
+      <img sc-camel-src="{{ logoSrc }}" alt="Mr. Keramika" style="height:52px;width:auto;display:block">
+      <div style="font-size:12px;line-height:1.4;color:#9AA3AD;font-weight:600">{{ t.administration }}</div>
+    </div>
+    <nav class="admin-main-nav" aria-label="{{ t.adminNavigation }}" style="display:flex;flex-direction:column;gap:2px;margin-top:16px">
+      <sc-for list="{{ navItems }}" as="n" hint-placeholder-count="5">
+        <button type="button" sc-camel-on-click="{{ n.onClick }}" aria-current="{{ n.current }}" style="display:flex;align-items:center;gap:12px;border:0;cursor:pointer;text-align:left;min-height:46px;padding:12px 12px;border-radius:6px;font-size:15px;font-weight:600;background:{{ n.bg }};color:{{ n.fg }}" style-hover="background:#13252F">
+          <svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" stroke-width="1.8" style="flex-shrink:0"><path d="{{ n.icon }}"></path></svg>
+          <span style="flex:1">{{ n.label }}</span>
+          <sc-if value="{{ n.dirty }}"><span class="admin-unsaved" role="img" aria-label="{{ t.unsavedChanges }}"></span></sc-if>
+
+        </button>
+      </sc-for>
+    </nav>
+    <div style="margin-top:auto;border-top:1px solid #1E313C;padding:16px 8px 0;display:flex;flex-direction:column;gap:10px">
+      <a href="#" sc-camel-on-click="{{ toWeb }}" style="color:#FFFFFF;font-size:14px;font-weight:600;display:flex;align-items:center;gap:8px" style-hover="color:#00C2E6">
+        <svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#00C2E6" stroke-width="2"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg>{{ t.openWebsite }}
+      </a>
+      <button sc-camel-on-click="{{ toggleDark }}" role="switch" aria-checked="{{ dark }}" style="display:flex;align-items:center;gap:10px;background:none;border:0;padding:4px 0;cursor:pointer;color:#FFFFFF;font-size:14px;font-weight:600">
+        <svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#00C2E6" stroke-width="2"><path d="{{ themeIcon }}"></path></svg>{{ themeLabel }}
+      </button>
+      <div style="font-size:13px;color:#9AA3AD">Roman Urek · <button sc-camel-on-click="{{ logout }}" style="background:none;border:0;padding:0;color:#9AA3AD;font-size:13px;text-decoration:underline;cursor:pointer">{{ t.signOut }}</button></div>
+    </div>
+  </aside>
+</sc-if>
+
+<main style="min-width:0;display:flex;flex-direction:column">
+  <sc-if value="{{ isMobile }}" hint-placeholder-val="{{ false }}">
+    <div style="position:sticky;top:0;z-index:30;background:#0D1B24;color:#FFFFFF;display:flex;align-items:center;gap:12px;padding:8px 14px;min-height:60px">
+      <sc-if value="{{ showBack }}">
+        <button sc-camel-on-click="{{ goBack }}" aria-label="{{ t.back }}" style="width:44px;height:44px;border:0;border-radius:6px;background:#13252F;color:#FFFFFF;cursor:pointer;font-size:18px">←</button>
+      </sc-if>
+      <sc-if value="{{ noBack }}">
+        <img sc-camel-src="{{ logoSrc }}" alt="Mr. Keramika" style="height:40px;width:auto;display:block">
+      </sc-if>
+      <h1 class="admin-page-title" tabindex="-1" style="font-weight:700;font-size:17px;flex:1;min-width:0;line-height:1.25;overflow-wrap:anywhere;margin:0">{{ pageTitle }}</h1>
+      <button sc-camel-on-click="{{ toggleDark }}" aria-label="{{ themeLabel }}" style="width:44px;height:44px;border:0;border-radius:6px;background:#13252F;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0">
+        <svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#00C2E6" stroke-width="2"><path d="{{ themeIcon }}"></path></svg>
+      </button>
+    </div>
+  </sc-if>
+
+  <div style="flex:1;padding:{{ mainPad }};max-width:1240px;width:100%">
+
+  <sc-if value="{{ isDesktop }}" hint-placeholder-val="{{ true }}">
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:24px;flex-wrap:wrap">
+      <div style="display:flex;align-items:center;gap:12px">
+        <sc-if value="{{ showBack }}"><button type="button" sc-camel-on-click="{{ goBack }}" aria-label="{{ t.back }}" style="border:1.5px solid var(--inb,#C4CBD1);background:var(--sf,#FFFFFF);cursor:pointer;border-radius:6px;padding:8px 12px;font-weight:700;color:var(--tx,#0D1B24)">←</button></sc-if>
+        <h1 class="admin-page-title" tabindex="-1" style="font-size:28px;font-weight:800;margin:0">{{ pageTitle }}</h1>
+      </div>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{ storageWarning }}">
+    <section class="admin-panel admin-storage-warning">
+      <p role="alert" class="admin-error">{{ t.storageWarning }}</p>
+      <button type="button" class="admin-button" sc-camel-on-click="{{ exportBackup }}" disabled="{{ siteSaveDisabled }}">{{ t.exportBackup }}</button>
+    </section>
+  </sc-if>
+  <sc-if value="{{ saveError }}">
+    <section class="admin-panel" style="margin-bottom:14px">
+      <p role="alert" class="admin-error" style="margin:0">{{ saveError }}</p>
+      <sc-if value="{{ hasConflict }}">
+        <div class="admin-controls">
+          <button type="button" class="admin-button" sc-camel-on-click="{{ keepDraft }}">{{ t.keepDraft }}</button>
+          <button type="button" class="admin-button" sc-camel-on-click="{{ useSaved }}">{{ t.useSaved }}</button>
+        </div>
+      </sc-if>
+    </section>
+  </sc-if>
+  <sc-if value="{{ recovered }}"><p role="status" class="admin-status">{{ t.recoveredDraft }}</p></sc-if>
+
+  <!-- PREGLED -->
+  <sc-if value="{{ isDash }}" hint-placeholder-val="{{ true }}">
+    <p class="admin-intro">{{ t.dashboardIntro }}</p>
+    <div class="admin-tasks">
+      <sc-for list="{{ quickActions }}" as="action">
+        <button type="button" class="admin-task" data-primary="{{ action.primary }}" sc-camel-on-click="{{ action.run }}">
+          <span class="admin-task-icon" aria-hidden="true"><svg width="23" height="23" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="{{ action.icon }}"></path></svg></span>
+          <span class="admin-task-copy"><strong>{{ action.label }}</strong><small>{{ action.hint }}</small></span>
+          <span class="admin-task-arrow" aria-hidden="true">→</span>
+        </button>
+      </sc-for>
+    </div>
+    <section class="admin-panel" style="margin-top:14px">
+      <h2 class="admin-panel-title">{{ t.backupTitle }}</h2>
+      <p class="admin-muted">{{ t.backupHint }}</p>
+      <div class="admin-controls">
+        <button type="button" class="admin-button" sc-camel-on-click="{{ exportBackup }}" disabled="{{ siteSaveDisabled }}">{{ t.exportBackup }}</button>
+        <label class="admin-button admin-pick">
+          {{ t.importBackup }}
+          <input type="file" accept=".json,application/json" disabled="{{ siteSaveDisabled }}" sc-camel-on-change="{{ importBackup }}">
+        </label>
+      </div>
+      <sc-if value="{{ backupStatus }}"><p role="status" class="admin-status">{{ backupStatus }}</p></sc-if>
+    </section>
+    <details class="admin-preflight">
+      <summary>{{ t.publishChecklist }}</summary>
+      <div style="display:grid;gap:8px;padding-top:10px">
+        <div style="display:flex;justify-content:flex-end">
+          <div style="font-size:14px;font-weight:700;color:var(--ok,#006E8E)">{{ ckDone }} / {{ ckTotal }} {{ t.complete }}</div>
+        </div>
+        <div style="height:8px;border-radius:4px;background:#E4E7EA;margin-top:12px;overflow:hidden"><div style="height:100%;width:{{ ckPct }};background:#00C2E6;transition:width .3s"></div></div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));column-gap:32px;margin-top:8px">
+          <sc-for list="{{ checklist }}" as="c" hint-placeholder-count="8">
+            <div style="display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--ln,#E1E5E8);min-height:56px">
+              <button sc-camel-on-click="{{ c.onCheck }}" aria-label="{{ c.label }}" disabled="{{ c.auto }}" style="flex-shrink:0;width:26px;height:26px;border-radius:50%;border:2px solid {{ c.bd }};background:{{ c.bg }};display:flex;align-items:center;justify-content:center;padding:0;cursor:{{ c.cursor }}">
+                <svg width="13" height="13" sc-camel-view-box="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="{{ c.tick }}" stroke-width="3.5"><path d="m5 12 5 5 9-10"></path></svg>
+              </button>
+              <span style="flex:1;min-width:0"><span style="display:block;font-size:15px;font-weight:600;color:{{ c.fg }};text-decoration:{{ c.strike }}">{{ c.label }}</span><sc-if value="{{ c.hint }}"><span style="display:block;font-size:12px;color:var(--mt,#4A5862);margin-top:2px">{{ c.hint }}</span></sc-if></span>
+              <sc-if value="{{ c.showGo }}"><button sc-camel-on-click="{{ c.go }}" style="flex-shrink:0;border:0;background:none;cursor:pointer;color:var(--ok,#006E8E);font-weight:700;font-size:14px;padding:8px 0;min-height:40px">{{ t.completeAction }} →</button></sc-if>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </details>
+  </sc-if>
+
+  <!-- GALERIJA: seznam -->
+  <sc-if value="{{ isProjectList }}" hint-placeholder-val="{{ false }}">
+    <div class="admin-controls" style="justify-content:space-between;align-items:flex-start;margin-bottom:16px">
+      <p class="admin-muted" style="max-width:55ch;margin:4px 0">{{ galleryListHint }}</p>
+      <button type="button" class="admin-button admin-button-primary" sc-camel-on-click="{{ newProject }}" disabled="{{ siteSaveDisabled }}">+ {{ t.newProject }}</button>
+    </div>
+    <sc-if value="{{ gallerySaveNotice }}"><p class="admin-status" role="status" style="margin:0 0 14px">{{ gallerySaveNotice }}</p></sc-if>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px">
+      <sc-for list="{{ projects }}" as="p" hint-placeholder-count="6">
+        <div style="background:var(--sf,#FFFFFF);border-radius:8px;border:1px solid var(--ln,#E1E5E8);overflow:hidden;display:flex;flex-direction:column">
+          <div style="position:relative;aspect-ratio:4/3;background:linear-gradient(100deg,#D3D8DC 30%,#E6E9EC 50%,#D3D8DC 70%);background-size:200% 100%;animation:mrkShimmer 1.8s linear infinite">
+            <sc-if value="{{ p.cover }}">
+              <img sc-camel-src="{{ p.cover.url }}" alt="{{ p.cover.name }}" style="width:100%;height:100%;object-fit:cover;display:block">
+            </sc-if>
+            <sc-if value="{{ p.noCover }}">
+              <span style="display:grid;place-items:center;height:100%;font-size:12px;color:#4A5862">{{ t.noPhoto }}</span>
+            </sc-if>
+            <span style="position:absolute;top:10px;left:10px;font-size:12px;font-weight:700;padding:4px 8px;border-radius:3px;background:{{ p.stBg }};color:#0D1B24;pointer-events:none">{{ p.statusLabel }}</span>
+          </div>
+          <div style="padding:14px 16px;display:flex;flex-direction:column;gap:4px;flex:1">
+            <div style="font-weight:700;font-size:16px;color:var(--tx,#0D1B24)">{{ p.typeName }}</div>
+            <div style="font-size:13px;color:var(--mt,#4A5862)">{{ p.photoCount }}</div>
+          </div>
+          <button sc-camel-on-click="{{ p.onEdit }}" style="border:0;border-top:1px solid var(--ln,#E1E5E8);background:var(--sf,#FFFFFF);cursor:pointer;padding:14px;font-weight:700;font-size:14px;color:var(--ok,#006E8E);min-height:48px" style-hover="background:var(--hv,#F7F8F9)">{{ t.edit }}</button>
+        </div>
+      </sc-for>
+    </div>
+  </sc-if>
+
+  <!-- GALERIJA: urejanje -->
+  <sc-if value="{{ isProjectEdit }}" hint-placeholder-val="{{ false }}">
+    <div class="admin-editor">
+      <section class="admin-panel" aria-labelledby="gallery-photos-heading">
+        <h2 class="admin-panel-title admin-step-title" id="gallery-photos-heading"><span class="admin-step" aria-hidden="true">1</span>{{ t.photos }}</h2>
+        <p class="admin-muted" id="gallery-photo-help">{{ t.galleryPhotoHelp }}</p>
+        <div class="admin-photo-target" data-dragging="{{ photoDragging }}" sc-camel-on-drag-over="{{ allowPhotoDrop }}" sc-camel-on-drag-leave="{{ leavePhotoDrop }}" sc-camel-on-drop="{{ dropProjectPhotos }}">
+          <div class="admin-controls">
+            <label class="admin-button admin-pick">
+              {{ t.chooseGalleryFiles }}
+              <input id="gallery-file" type="file" accept="image/jpeg,image/png,image/webp" disabled="{{ mediaBusy }}" multiple="{{ true }}" aria-invalid="{{ missingPhotos }}" aria-describedby="gallery-photo-help" sc-camel-on-change="{{ onCapture }}">
+            </label>
+            <label class="admin-button admin-pick">
+              {{ t.takeGalleryPhoto }}
+              <input type="file" accept="image/jpeg,image/png,image/webp" disabled="{{ mediaBusy }}" capture="environment" sc-camel-on-change="{{ onCapture }}">
+            </label>
+          </div>
+          <sc-if value="{{ mediaBusy }}"><span role="status">{{ t.readingImage }}</span></sc-if>
+        </div>
+        <sc-if value="{{ missingPhotos }}"><p class="admin-error" role="alert">{{ t.galleryNeedsPhoto }}</p></sc-if>
+        <sc-if value="{{ hasProjectPhotos }}">
+          <div class="admin-project-photos">
+            <sc-for list="{{ projectPhotos }}" as="photo">
+              <figure style="margin:0;display:grid;gap:4px;align-content:start">
+                <img sc-camel-src="{{ photo.url }}" alt="{{ photo.name }}" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px">
+                <label class="admin-muted" style="display:grid;gap:3px">{{ t.photoAltSl }}
+                  <input style="min-width:0;width:100%" sc-camel-max-length="{{ 300 }}" lang="sl" value="{{ photo.altSl }}" sc-camel-on-change="{{ photo.onAltSl }}">
+                </label>
+                <label class="admin-muted" style="display:grid;gap:3px">{{ t.photoAltEn }}
+                  <input style="min-width:0;width:100%" sc-camel-max-length="{{ 300 }}" lang="en" value="{{ photo.altEn }}" sc-camel-on-change="{{ photo.onAltEn }}">
+                </label>
+                <sc-if value="{{ photo.cover }}"><span class="admin-muted">{{ t.cover }}</span></sc-if>
+                <sc-if value="{{ photo.extra }}"><button type="button" class="admin-photo-action" sc-camel-on-click="{{ photo.makeCover }}">{{ t.useAsCover }}</button></sc-if>
+                <button type="button" class="admin-photo-action admin-button-danger" sc-camel-on-click="{{ photo.remove }}">{{ t.removePhoto }}</button>
+              </figure>
+            </sc-for>
+          </div>
+        </sc-if>
+      </section>
+
+      <section class="admin-panel" aria-labelledby="gallery-type-heading">
+        <h2 class="admin-panel-title admin-step-title" id="gallery-type-heading"><span class="admin-step" aria-hidden="true">2</span>{{ t.serviceType }}</h2>
+        <p class="admin-muted" id="gallery-type-help">{{ t.galleryEditorHint }}</p>
+        <sc-raw-select id="gallery-type" value="{{ ed.type }}" aria-labelledby="gallery-type-heading" aria-describedby="gallery-type-help" aria-invalid="{{ missingService }}" sc-camel-on-change="{{ onEdType }}" style="font-size:16px;padding:11px 12px;border-radius:8px;border:1px solid var(--inb);background:var(--sf);color:var(--tx);width:100%;min-height:46px">
+          <option value="">{{ t.selectGalleryService }}</option>
+          <sc-for list="{{ typeOptions }}" as="o"><option value="{{ o.value }}">{{ o.label }}</option></sc-for>
+        </sc-raw-select>
+        <sc-if value="{{ missingService }}"><p class="admin-error" role="alert">{{ t.selectGalleryService }}</p></sc-if>
+        <sc-if value="{{ hiddenGalleryService }}"><p class="admin-muted">{{ t.hiddenGalleryHint }}</p></sc-if>
+      </section>
+
+      <div class="admin-savebar">
+        <label class="admin-controls admin-status">
+          <input type="checkbox" checked="{{ ed.published }}" sc-camel-on-change="{{ onPublish }}" style="width:20px;height:20px;margin:0">
+          {{ t.showGalleryPhotos }}
+        </label>
+        <div class="admin-controls">
+          <button type="button" class="admin-button {{ deleteStyle }}" sc-camel-on-click="{{ deleteProject }}" disabled="{{ saving }}">{{ delLabel }}</button>
+          <button type="button" class="admin-button admin-button-primary" sc-camel-on-click="{{ saveProject }}" disabled="{{ siteSaveDisabled }}">{{ gallerySaveLabel }}</button>
+        </div>
+      </div>
+    </div>
+  </sc-if>
+
+  <!-- STORITVE -->
+  <sc-if value="{{ isServices }}" hint-placeholder-val="{{ false }}">
+    <p style="font-size:14px;color:var(--mt,#4A5862);margin:0 0 16px;line-height:1.5;max-width:720px">{{ t.serviceOrder }}</p>
+    <div class="admin-controls" style="margin-bottom:16px">
+      <button type="button" class="admin-button admin-button-primary" sc-camel-on-click="{{ addService }}" disabled="{{ siteSaveDisabled }}">+ {{ t.addService }}</button>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <sc-for list="{{ services }}" as="s" hint-placeholder-count="6">
+        <div style="background:var(--sf,#FFFFFF);border-radius:8px;border:1px solid var(--ln,#E1E5E8);padding:14px;display:grid;grid-template-columns:{{ svcCols }};gap:14px;align-items:center;opacity:{{ s.opacity }}">
+          <div style="display:flex;align-items:center;gap:10px">
+            <div style="display:flex;flex-direction:column;gap:2px">
+              <button sc-camel-on-click="{{ s.up }}" aria-label="{{ s.upLabel }}" disabled="{{ s.first }}" style="width:44px;height:44px;border:1px solid var(--ln2,#D9DDE1);border-radius:4px;background:var(--sf,#FFFFFF);cursor:pointer;color:var(--mt,#4A5862)">↑</button>
+              <button sc-camel-on-click="{{ s.down }}" aria-label="{{ s.downLabel }}" disabled="{{ s.last }}" style="width:44px;height:44px;border:1px solid var(--ln2,#D9DDE1);border-radius:4px;background:var(--sf,#FFFFFF);cursor:pointer;color:var(--mt,#4A5862)">↓</button>
+            </div>
+
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px">
+            <label style="display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:700;color:var(--mt,#4A5862)">Slovenščina
+              <input id="{{ s.slId }}" lang="sl" value="{{ s.sl }}" sc-camel-max-length="{{ s.maxLength }}" aria-invalid="{{ s.slInvalid }}" aria-describedby="{{ s.slErrorId }}" sc-camel-on-change="{{ s.onSl }}" style="font-size:15px;padding:10px 12px;border-radius:6px;border:1.5px solid var(--inb,#C4CBD1);background:var(--sf,#FFFFFF);color:var(--tx,#0D1B24);width:100%;outline-color:#0097C1">
+            </label>
+            <label style="display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:700;color:var(--mt,#4A5862)">English
+              <input id="{{ s.enId }}" lang="en" value="{{ s.en }}" sc-camel-max-length="{{ s.maxLength }}" aria-invalid="{{ s.enInvalid }}" aria-describedby="{{ s.enErrorId }}" sc-camel-on-change="{{ s.onEn }}" style="font-size:15px;padding:10px 12px;border-radius:6px;border:1.5px solid {{ s.enBd }};background:var(--sf,#FFFFFF);color:var(--tx,#0D1B24);width:100%;outline-color:#0097C1">
+            </label>
+            <sc-if value="{{ s.issue }}"><span class="admin-error" style="grid-column:1/-1" id="{{ s.errorId }}" role="alert">{{ t.serviceNamesRequired }}</span></sc-if>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;justify-content:flex-end">
+            <span style="font-size:13px;font-weight:600;color:var(--mt,#4A5862)">{{ s.visLabel }}</span>
+            <button sc-camel-on-click="{{ s.toggle }}" role="switch" aria-checked="{{ s.visible }}" aria-label="{{ s.visLabel }}" style="width:52px;height:30px;border-radius:15px;border:0;cursor:pointer;position:relative;background:{{ s.track }}">
+              <span style="position:absolute;top:3px;left:{{ s.knob }};width:24px;height:24px;border-radius:50%;background:var(--sf,#FFFFFF);box-shadow:0 1px 2px rgba(0,0,0,.25)"></span>
+            </button>
+          </div>
+          <sc-if value="{{ s.unsaved }}"><button type="button" class="admin-button" style="grid-column:1/-1;justify-self:start" sc-camel-on-click="{{ s.discard }}" disabled="{{ saving }}">{{ t.discardService }}</button></sc-if>
+          <sc-if value="{{ s.deletable }}">
+            <div style="grid-column:1/-1">
+              <button type="button" class="admin-button admin-button-danger" sc-camel-on-click="{{ s.deleteService }}" disabled="{{ s.deleteDisabled }}">{{ t.deleteService }}</button>
+              <sc-if value="{{ s.inUse }}"><p class="admin-muted">{{ t.serviceInUse }}</p></sc-if>
+            </div>
+          </sc-if>
+        </div>
+      </sc-for>
+    </div>
+    <button type="button" class="admin-button" style="margin-top:12px" sc-camel-on-click="{{ toggleSvcConfirm }}">{{ svcConfirmLabel }}</button>
+  </sc-if>
+
+  <!-- NASTAVITVE -->
+  <sc-if value="{{ isSettings }}" hint-placeholder-val="{{ false }}">
+    <p class="admin-intro">{{ t.settingsIntro }}</p>
+    <div class="admin-settings-nav" role="group" aria-label="{{ t.settings }}">
+      <sc-for list="{{ settingsTabs }}" as="tab">
+        <button type="button" class="admin-pill" aria-pressed="{{ tab.on }}" sc-camel-on-click="{{ tab.open }}">{{ tab.label }}</button>
+      </sc-for>
+    </div>
+    <sc-if value="{{ showContactSettings }}">
+      <section class="admin-panel">
+        <h2 class="admin-panel-title">{{ t.businessContact }}</h2>
+        <p class="admin-muted">{{ t.contactSettingsHint }}</p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px 20px">
+          <sc-for list="{{ companyFields }}" as="c">
+            <label style="display:grid;align-content:start;gap:6px;font-size:14px;font-weight:650;min-width:0">
+              {{ c.label }}
+              <input id="{{ c.id }}" aria-invalid="{{ c.invalid }}" aria-describedby="{{ c.errorId }}" value="{{ c.value }}" sc-camel-on-change="{{ c.onChange }}" placeholder="{{ c.ph }}" type="{{ c.type }}" style="font-size:16px;padding:11px 12px;border-radius:8px;border:1px solid var(--inb);background:var(--sf);color:var(--tx);width:100%">
+              <sc-if value="{{ c.error }}"><span class="admin-error" role="alert" id="{{ c.errorId }}">{{ c.error }}</span></sc-if>
+              <sc-if value="{{ c.hint }}"><span class="admin-muted">{{ c.hint }}</span></sc-if>
+            </label>
+          </sc-for>
+        </div>
+      </section>
+    </sc-if>
+    <sc-if value="{{ showMediaSettings }}">
+      <section class="admin-panel">
+        <h2 class="admin-panel-title">{{ t.appearance }}</h2>
+        <p class="admin-muted">{{ t.appearanceHint }}</p>
+        <div class="admin-media-list">
+          <sc-for list="{{ mediaFields }}" as="media">
+            <div class="admin-media-row" id="{{ media.id }}">
+              <div class="admin-media-thumb">
+                <sc-if value="{{ media.url }}"><img sc-camel-src="{{ media.url }}" alt="{{ media.label }}"></sc-if>
+                <sc-if value="{{ media.empty }}">{{ media.empty }}</sc-if>
+              </div>
+              <div>
+                <h3>{{ media.label }}</h3>
+                <div class="admin-controls">
+                  <label class="admin-button admin-pick">
+                    {{ t.chooseImage }}
+                    <input type="file" aria-label="{{ media.label }}" accept="image/jpeg,image/png,image/webp" disabled="{{ mediaBusy }}" sc-camel-on-change="{{ media.select }}">
+                  </label>
+                  <sc-if value="{{ media.custom }}">
+                    <button type="button" class="admin-photo-action" sc-camel-on-click="{{ media.reset }}" disabled="{{ mediaBusy }}">{{ t.restoreDefault }}</button>
+                  </sc-if>
+                </div>
+              </div>
+            </div>
+          </sc-for>
+        </div>
+        <sc-if value="{{ mediaBusy }}"><span role="status">{{ t.readingImage }}</span></sc-if>
+      </section>
+    </sc-if>
+    <sc-if value="{{ showTextSettings }}">
+      <section class="admin-panel">
+        <h2 class="admin-panel-title">{{ t.websiteCopy }}</h2>
+        <p class="admin-muted">{{ t.textLanguageHint }}</p>
+        <div class="admin-controls" role="group" aria-label="{{ t.textLanguage }}">
+          <sc-for list="{{ txLangTabs }}" as="l">
+            <button type="button" class="admin-pill" sc-camel-on-click="{{ l.onClick }}" aria-pressed="{{ l.active }}" lang="{{ l.code }}">{{ l.label }}</button>
+          </sc-for>
+        </div>
+        <p class="admin-muted">{{ t.emptyTextHint }}</p>
+        <sc-for list="{{ textGroups }}" as="group">
+          <details class="admin-copy-group" open="{{ group.open }}" sc-camel-on-toggle="{{ group.onToggle }}">
+            <summary>{{ group.label }}<sc-if value="{{ group.sample }}"><small class="admin-copy-sample">{{ group.sample }}</small></sc-if></summary>
+            <div style="display:grid;gap:12px;margin-top:8px">
+              <sc-if value="{{ group.about }}">
+                <p class="admin-muted">{{ t.aboutEditorHint }}</p>
+                <sc-if value="{{ aboutHidden }}"><p class="admin-muted">{{ t.aboutHiddenHint }}</p></sc-if>
+              </sc-if>
+              <sc-for list="{{ group.fields }}" as="c">
+                <label style="display:grid;gap:6px;font-size:14px;font-weight:650">
+                  {{ c.label }}
+                  <textarea value="{{ c.value }}" placeholder="{{ c.placeholder }}" sc-camel-on-change="{{ c.onChange }}" rows="{{ c.rows }}" lang="{{ txLang }}" style="font-size:16px;padding:10px 12px;border-radius:8px;border:1px solid var(--inb);background:var(--sf);color:var(--tx);width:100%;resize:vertical;line-height:1.5"></textarea>
+                </label>
+              </sc-for>
+              <sc-if value="{{ group.about }}"><button type="button" class="admin-button" style="justify-self:start" sc-camel-on-click="{{ changePortrait }}">{{ t.changePortrait }}</button></sc-if>
+              <sc-if value="{{ group.previewLabel }}">
+                <button type="button" class="admin-button" style="justify-self:start" disabled="{{ group.previewDisabled }}" sc-camel-on-click="{{ group.openPreview }}">{{ group.previewLabel }}</button>
+                <sc-if value="{{ group.previewHint }}"><p class="admin-muted">{{ group.previewHint }}</p></sc-if>
+              </sc-if>
+            </div>
+          </details>
+        </sc-for>
+      </section>
+    </sc-if>
+    <sc-if value="{{ showSectionSettings }}">
+      <section class="admin-panel">
+        <h2 class="admin-panel-title">{{ t.websiteSections }}</h2>
+        <p class="admin-muted">{{ t.sectionPlacement }}</p>
+        <sc-for list="{{ sections }}" as="s">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 0;border-top:1px solid var(--ln)">
+            <div>
+              <div style="font-size:15px;font-weight:650">{{ s.label }}</div>
+              <sc-if value="{{ s.hint }}"><div class="admin-muted">{{ s.hint }}</div></sc-if>
+            </div>
+            <button type="button" sc-camel-on-click="{{ s.toggle }}" role="switch" aria-checked="{{ s.on }}" aria-label="{{ s.label }}" style="flex-shrink:0;width:52px;height:34px;border:0;border-radius:17px;cursor:pointer;position:relative;background:{{ s.track }}">
+              <span style="position:absolute;top:6px;left:{{ s.knob }};width:22px;height:22px;background:var(--sf);border-radius:50%"></span>
+            </button>
+          </div>
+        </sc-for>
+      </section>
+    </sc-if>
+  </sc-if>
+
+  <sc-if value="{{ showSettingsSave }}">
+    <div class="admin-savebar">
+      <p role="status" class="admin-status" data-dirty="{{ hasUnsaved }}">{{ saveStatus }}</p>
+      <div class="admin-controls">
+        <button type="button" class="admin-button admin-button-primary" sc-camel-on-click="{{ saveGeneric }}" disabled="{{ settingsSaveDisabled }}">{{ t.saveChanges }}</button>
+        <sc-if value="{{ hasUnsaved }}"><button type="button" class="admin-button" sc-camel-on-click="{{ discardChanges }}" disabled="{{ siteSaveDisabled }}">{{ t.discardChanges }}</button></sc-if>
+        <button type="button" class="admin-button" disabled="{{ aboutPreviewDisabled }}" sc-camel-on-click="{{ previewSettings }}">{{ previewLabel }}</button>
+      </div>
+    </div>
+  </sc-if>
+  <sc-if value="{{ showMobileLogout }}"><button type="button" class="admin-button" style="margin-top:14px" sc-camel-on-click="{{ logout }}">{{ t.signOut }}</button></sc-if>
+
+  </div>
+
+  <sc-if value="{{ isMobile }}" hint-placeholder-val="{{ false }}">
+    <nav class="admin-mobile-nav" aria-label="{{ t.adminNavigation }}" style="position:sticky;bottom:0;z-index:30;background:#0D1B24;display:grid;grid-template-columns:repeat(4,1fr);padding:6px 2px calc(6px + env(safe-area-inset-bottom));border-top:1px solid #1E313C">
+      <sc-for list="{{ navItems }}" as="n" hint-placeholder-count="5">
+        <button type="button" sc-camel-on-click="{{ n.onClick }}" aria-current="{{ n.current }}" style="position:relative;border:0;background:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px;overflow-wrap:anywhere;padding:6px 2px;min-height:54px;color:{{ n.tabFg }};font-size:10.5px;font-weight:600">
+          <svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" stroke-width="1.8"><path d="{{ n.icon }}"></path></svg>
+          <span>{{ n.short }}</span>
+          <sc-if value="{{ n.dirty }}"><span class="admin-unsaved" role="img" aria-label="{{ t.unsavedChanges }}" style="position:absolute;top:5px;right:9px"></span></sc-if>
+
+        </button>
+      </sc-for>
+    </nav>
+  </sc-if>
+</main>
+</sc-if>
+
+<sc-if value="{{ toast }}" hint-placeholder-val="{{ false }}">
+  <div role="alert" style="position:fixed;left:50%;bottom:144px;transform:translateX(-50%);z-index:90;background:#0D1B24;color:#FFFFFF;font-size:14px;font-weight:600;padding:12px 18px;border-radius:6px;box-shadow:0 6px 24px rgba(13,27,36,.3);display:flex;gap:10px;align-items:center">
+    <svg aria-hidden="true" width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#F5B83D" stroke-width="2.5"><path d="M12 8v5M12 16.5v.5M12 3l9 16H3z"></path></svg>{{ toast }}
+  </div>
+</sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script="">
+/* @demo-model */
+const ADMIN_TEXT = {
+  "sl": {
+    "prototype": "PREDOGLED",
+    "sampleNotice": "Lokalni predogled. Spremembe veljajo v tem brskalniku.",
+    "preview": "Predogled",
+    "previewWeb": "Web",
+    "loginHeading": "Predogled administracije",
+    "email": "E-pošta",
+    "signIn": "Začnite urejati",
+    "sampleLogin": "Tukaj lahko dodate fotografije in uredite vsebino spletne strani.",
+    "administration": "Administracija",
+    "openWebsite": "Odprite spletno stran",
+    "signOut": "Zaprite predogled administracije",
+    "back": "Nazaj",
+    "newProject": "Dodaj fotografije",
+    "publishChecklist": "Podatki za pregled z lastnikom",
+    "complete": "urejeno",
+    "completeAction": "Dopolni",
+    "visit": "Ogled",
+    "status": "Status",
+    "call": "Pokliči",
+    "remove": "Odstrani",
+    "edit": "Uredi",
+    "scope": "Obseg del",
+    "description": "Opis",
+    "serviceType": "Vrsta del",
+    "photos": "Fotografije",
+    "removePhoto": "Odstrani fotografijo",
+    "cover": "Naslovna",
+    "save": "Shrani",
+    "serviceOrder": "Vrstni red na seznamu določa vrstni red na strani. Fotografije dodate v razdelku Galerija.",
+    "addService": "Dodaj storitev",
+    "discardService": "Prekliči dodajanje",
+    "serviceNamesRequired": "Vnesite ime storitve v slovenščini in angleščini.",
+    "moveUp": "Gor",
+    "moveDown": "Dol",
+    "photo": "Foto",
+    "saveChanges": "Shrani spremembe",
+    "delete": "Izbriši",
+    "businessContact": "Podjetje in kontakt",
+    "websiteCopy": "Besedila na strani",
+    "websiteSections": "Razdelki na strani",
+    "interfaceLanguage": "Jezik vmesnika",
+    "all": "Vsa",
+    "dashboard": "Pregled",
+    "projects": "Galerija",
+    "services": "Storitve",
+    "settings": "Nastavitve strani",
+    "settingsShort": "Nastavitve",
+    "desktop": "Računalnik",
+    "mobile": "Telefon",
+    "phone": "Telefon",
+    "heroTitle": "Naslov v uvodu",
+    "heroText": "Besedilo v uvodu",
+    "about": "O meni",
+    "published": "Objavljeno",
+    "draft": "Osnutek",
+    "projectSaved": "Fotografije shranjene",
+    "cancel": "Prekliči",
+    "deleteConfirm": "Želite izbrisati te fotografije?",
+    "projectDeleted": "Fotografije izbrisane",
+    "visible": "Prikazano",
+    "hidden": "Skrito",
+    "changesSaved": "Spremembe shranjene",
+    "process": "Kako poteka sodelovanje",
+    "aboutPhoto": "Fotografija v razdelku »O meni«",
+    "realPhotoOnly": "Uporabite svojo fotografijo.",
+    "lightMode": "Svetli način",
+    "darkMode": "Temni način",
+    "serviceListConfirmed": "✓ Seznam storitev potrjen",
+    "confirmServices": "Potrjujem seznam storitev",
+    "businessAddress": "Naslov podjetja",
+    "companyNumbers": "Matična in davčna številka",
+    "socialLinks": "Povezavi do Facebooka in Instagrama",
+    "aboutInBothLanguages": "Besedilo »O meni« v SL in EN",
+    "threeProjects": "Vsaj 3 objavljene fotografije",
+    "publishedCount": "Objavljenih: ",
+    "serviceListReady": "Potrjen seznam storitev",
+    "privacyPolicy": "Politika zasebnosti",
+    "transparentLogo": "Logotip s prozornim ozadjem (PNG ali WebP)",
+    "logoChecklistHint": "Označite, ko je logotip pripravljen za objavo.",
+    "brand": "Ime podjetja",
+    "legalName": "Pravno ime",
+    "address": "Naslov",
+    "addressExample": "Ulica, hišna št., poštna št., kraj",
+    "registrationNumber": "Matična številka",
+    "taxNumber": "Davčna številka",
+    "serviceArea": "Območje dela",
+    "facebookLink": "Facebook (povezava)",
+    "instagramLink": "Instagram (povezava)",
+    "privacyLink": "Politika zasebnosti (povezava)",
+    "privacyHint": "Vnesite povezavo do objavljene politike zasebnosti.",
+    "appearance": "Videz strani",
+    "appearanceHint": "Izberite JPG, PNG ali WebP do 10 MB. Spremembe potrdite z gumbom Shrani spremembe.",
+    "heroImage": "Naslovna fotografija",
+    "brandImage": "Logotip",
+    "ownerImage": "Fotografija za razdelek »O meni«",
+    "restoreDefault": "Obnovite privzeto sliko",
+    "readingImage": "Branje fotografije …",
+    "imageType": "Izberite veljavno fotografijo JPG, PNG ali WebP.",
+    "imageSize": "Fotografija ne sme presegati 10 MB.",
+    "imageReadFailed": "Fotografije ni bilo mogoče prebrati.",
+    "sessionSave": "Spremembe so vidne v tem predogledu in bodo po osvežitvi izgubljene.",
+    "openPreview": "Poglejte spletno stran",
+    "ctaText": "Besedilo gumba za ponudbo",
+    "contactTitle": "Naslov obrazca za povpraševanje",
+    "valuesSection": "Vrednote na naslovnici",
+    "homepageContent": "Naslovnica",
+    "valuesContent": "Vrednote na naslovnici",
+    "processContent": "Potek sodelovanja",
+    "contactContent": "Besedilo ob obrazcu na naslovnici",
+    "itemTitle": "Naslov {n}",
+    "itemText": "Besedilo {n}",
+    "motto": "Slogan",
+    "contactIntro": "Uvod v obrazec",
+    "contactKicker": "Besedilo nad naslovom obrazca",
+    "galleryFilters": "Prikaži filtre v galeriji",
+    "decorativeCard": "Dekorativna keramika",
+    "contactLead": "Poudarjeni poziv",
+    "contactBody": "Besedilo ob obrazcu",
+    "bandHeadingA": "Naslov poziva, prva vrstica",
+    "bandHeadingB": "Naslov poziva, druga vrstica",
+    "bandText": "Besedilo poziva",
+    "bandButton": "Gumb v pozivu",
+    "sectionPlacement": "Če skrijete stran »O meni«, se razdelek s potekom sodelovanja prikaže na naslovnici, če je vklopljen.",
+    "useAsCover": "Uporabi kot naslovno",
+    "noPhoto": "Brez fotografije",
+    "invalidPublicLinks": "Spletne povezave se morajo začeti s http:// ali https://.",
+    "invalidPublicEmail": "Vnesite veljaven e-poštni naslov za stik.",
+    "editGalleryPhotos": "Uredi fotografije",
+    "galleryEmpty": "V galeriji še ni fotografij.",
+    "galleryPhotoCount": "Število fotografij: {count}",
+    "selectGalleryService": "Izberite vrsto del.",
+    "galleryNeedsPhoto": "Dodajte vsaj eno fotografijo.",
+    "galleryEditorHint": "Izbrana vrsta del bo prikazana kot oznaka na vsaki fotografiji.",
+    "adminNavigation": "Glavni meni administracije",
+    "dashboardIntro": "Kaj želite urediti? Izberite opravilo in po končanem urejanju shranite spremembe.",
+    "quickGalleryHint": "Dodajte fotografije opravljenega dela in izberite vrsto del.",
+    "changeHero": "Zamenjajte naslovno fotografijo",
+    "quickHeroHint": "Izberite fotografijo, ki bo prikazana na naslovnici.",
+    "editAbout": "Uredite »O meni«",
+    "quickAboutHint": "Uredite predstavitev v slovenščini ali angleščini in zamenjajte portret.",
+    "editContact": "Uredite kontaktne podatke",
+    "quickContactHint": "Spremenite telefonsko številko, e-pošto ali povezavi do družbenih omrežij.",
+    "settingsIntro": "Izberite, kaj želite spremeniti. Spremembe potrdite z gumbom na dnu.",
+    "mediaTab": "Slike",
+    "textTab": "Besedila",
+    "contactTab": "Kontakt",
+    "sectionsTab": "Razdelki",
+    "contactSettingsHint": "Ti podatki in povezave se prikažejo na spletni strani.",
+    "chooseImage": "Izberite sliko",
+    "defaultImage": "Privzeta slika",
+    "changePortrait": "Zamenjajte portret",
+    "textLanguage": "Jezik besedila na spletni strani",
+    "textLanguageHint": "Izberite jezik besedila, ki ga želite urediti.",
+    "savedHint": "Vse spremembe so shranjene.",
+    "unsavedChanges": "Imate neshranjene spremembe.",
+    "saving": "Shranjevanje …",
+    "galleryListHint": "Tukaj lahko dodate nove fotografije ali uredite tiste, ki ste jih že naložili.",
+    "galleryPhotoHelp": "Izberite eno ali več fotografij. Lahko jih tudi povlečete v polje. JPG, PNG ali WebP do 10 MB na fotografijo.",
+    "chooseGalleryFiles": "Izberite fotografije",
+    "takeGalleryPhoto": "Posnemite fotografijo",
+    "showGalleryPhotos": "Prikaži na spletni strani",
+    "hiddenGalleryHint": "Ta vrsta del je na spletni strani skrita. Fotografije se bodo prikazale, ko jo v razdelku Storitve znova prikažete.",
+    "savePublish": "Shrani in objavi",
+    "saveDraft": "Shrani kot osnutek",
+    "leaveGalleryConfirm": "Spremembe fotografij še niso shranjene. Želite zapustiti urejanje?",
+    "aboutTagline": "Slogan na strani »O meni«",
+    "aboutCallToAction": "Poziv k stiku na strani »O meni«",
+    "openTaglinePreview": "Poglejte slogan",
+    "openCallToActionPreview": "Poglejte poziv k stiku",
+    "openContactPreview": "Poglejte obrazec za povpraševanje",
+    "saveBeforePreview": "Za predogled najprej shranite spremembe.",
+    "openAboutPreview": "Poglejte »O meni«",
+    "aboutEditorHint": "Izberite jezik, uredite besedilo in shranite spremembe. Gumb »Poglejte O meni« odpre isto jezikovno različico.",
+    "aboutHiddenHint": "Stran »O meni« je skrita. Vklopite jo v razdelku »Razdelki« in shranite spremembe.",
+    "saveConflict": "Isti podatek je bil spremenjen v drugem zavihku. Preglejte spremembe pred ponovnim shranjevanjem.",
+    "saveFailed": "Sprememb ni bilo mogoče shraniti. Preglejte podatke in poskusite znova.",
+    "keepDraft": "Obdrži moje spremembe",
+    "useSaved": "Uporabi shranjeno različico",
+    "recoveredDraft": "Obnovili smo neshranjene spremembe iz tega zavihka.",
+    "backupTitle": "Varnostna kopija predogleda",
+    "backupHint": "Prenesite shranjene podatke, fotografije in osnutke v drug brskalnik. Datoteka vsebuje tudi zasebne osnutke galerije.",
+    "exportBackup": "Prenesi kopijo",
+    "importBackup": "Uvozi kopijo",
+    "replaceBackup": "Uvoz bo zamenjal trenutno vsebino in neshranjene spremembe. Želite nadaljevati?",
+    "backupInvalid": "Kopije ni bilo mogoče prebrati. Izberite veljavno datoteko predogleda.",
+    "backupRestored": "Varnostna kopija je obnovljena.",
+    "photoAltSl": "Opis fotografije (slovenščina)",
+    "photoAltEn": "Opis fotografije (angleščina)",
+    "publicEmailHint": "Javni kontakt v nogi strani. Preskusni obrazec ne pošilja e-pošte.",
+    "galleryLimit": "V eno skupino lahko dodate največ 60 fotografij.",
+    "imagesSkipped": "Število fotografij, ki jih ni bilo mogoče naložiti: {count}. Preverite format in velikost.",
+    "backupTooLarge": "Varnostna kopija presega omejitev 300 MB.",
+    "storageWarning": "Brskalnik sprememb ni mogel shraniti. Po osvežitvi se bodo izgubile. Preden zaprete stran, prenesite varnostno kopijo.",
+    "deleteService": "Izbriši storitev",
+    "deleteServiceConfirm": "Odstranim to storitev? Brisanje bo potrjeno, ko shranite spremembe.",
+    "serviceInUse": "Fotografije v galeriji uporabljajo to storitev. Najprej jih prerazvrstite ali izbrišite.",
+    "discardChanges": "Zavrzi spremembe",
+    "discardConfirm": "Zavržem neshranjene spremembe na tej strani?",
+    "emptyTextHint": "Če polje pustite prazno, se prikaže privzeto besedilo. Prazna predstavitev ostane prazna.",
+    "invalidPublicPhone": "Vnesite veljavno telefonsko številko ali pustite polje prazno.",
+    "serviceAreaSl": "Območje dela (slovenščina)",
+    "serviceAreaEn": "Območje dela (angleščina)"
+  },
+  "en": {
+    "prototype": "PREVIEW",
+    "sampleNotice": "Local demo. Changes apply in this browser.",
+    "preview": "Preview",
+    "previewWeb": "Website",
+    "loginHeading": "Administration preview",
+    "email": "Email",
+    "signIn": "Start editing",
+    "sampleLogin": "Add photos and edit the content of your website here.",
+    "administration": "Administration",
+    "openWebsite": "Open website",
+    "signOut": "Exit Admin demo",
+    "back": "Back",
+    "newProject": "Add photos",
+    "publishChecklist": "Details to review with the owner",
+    "complete": "complete",
+    "completeAction": "Complete",
+    "visit": "Site visit",
+    "status": "Status",
+    "call": "Call",
+    "remove": "Remove",
+    "edit": "Edit",
+    "scope": "Scope of work",
+    "description": "Description",
+    "serviceType": "Type of work",
+    "photos": "Photos",
+    "removePhoto": "Remove photo",
+    "cover": "Cover",
+    "save": "Save",
+    "serviceOrder": "Services appear on the website in this order. Add photos in Gallery.",
+    "addService": "Add service",
+    "discardService": "Cancel adding service",
+    "serviceNamesRequired": "Enter a service name in both Slovenian and English.",
+    "moveUp": "Move up",
+    "moveDown": "Move down",
+    "photo": "Photo",
+    "saveChanges": "Save changes",
+    "delete": "Delete",
+    "businessContact": "Business and contact",
+    "websiteCopy": "Website text",
+    "websiteSections": "Website sections",
+    "interfaceLanguage": "Interface language",
+    "all": "All",
+    "dashboard": "Overview",
+    "projects": "Gallery",
+    "services": "Services",
+    "settings": "Website settings",
+    "settingsShort": "Settings",
+    "desktop": "Desktop",
+    "mobile": "Mobile",
+    "phone": "Phone",
+    "heroTitle": "Hero heading",
+    "heroText": "Hero text",
+    "about": "About me",
+    "published": "Published",
+    "draft": "Draft",
+    "projectSaved": "Photos saved",
+    "cancel": "Cancel",
+    "deleteConfirm": "Delete these photos?",
+    "projectDeleted": "Photos deleted",
+    "visible": "Visible",
+    "hidden": "Hidden",
+    "changesSaved": "Changes saved",
+    "process": "How it works",
+    "aboutPhoto": "Photo in the ‘About me’ section",
+    "realPhotoOnly": "Use a photo of yourself.",
+    "lightMode": "Light mode",
+    "darkMode": "Dark mode",
+    "serviceListConfirmed": "✓ Service list confirmed",
+    "confirmServices": "Confirm service list",
+    "businessAddress": "Business address",
+    "companyNumbers": "Registration and tax numbers",
+    "socialLinks": "Facebook and Instagram links",
+    "aboutInBothLanguages": "About me text in SL and EN",
+    "threeProjects": "At least 3 published photos",
+    "publishedCount": "Published: ",
+    "serviceListReady": "Confirmed service list",
+    "privacyPolicy": "Privacy policy",
+    "transparentLogo": "Logo with a transparent background (PNG or WebP)",
+    "logoChecklistHint": "Mark this item when the logo is ready to publish.",
+    "brand": "Business name",
+    "legalName": "Legal name",
+    "address": "Address",
+    "addressExample": "Street, number, postcode, town",
+    "registrationNumber": "Registration number",
+    "taxNumber": "Tax number",
+    "serviceArea": "Service area",
+    "facebookLink": "Facebook link",
+    "instagramLink": "Instagram link",
+    "privacyLink": "Privacy policy link",
+    "privacyHint": "Enter the link to your published privacy policy.",
+    "appearance": "Website appearance",
+    "appearanceHint": "Choose a JPG, PNG or WebP file up to 10 MB. Apply your changes with Save changes.",
+    "heroImage": "Homepage photo",
+    "brandImage": "Logo",
+    "ownerImage": "Photo for the ‘About me’ section",
+    "restoreDefault": "Restore default image",
+    "readingImage": "Reading image …",
+    "imageType": "Choose a valid JPG, PNG or WebP image.",
+    "imageSize": "The image must be 10 MB or smaller.",
+    "imageReadFailed": "The image could not be read.",
+    "sessionSave": "Your changes are visible in this preview and will be lost when you refresh it.",
+    "openPreview": "View website",
+    "ctaText": "Quote button label",
+    "contactTitle": "Enquiry form heading",
+    "valuesSection": "Homepage values",
+    "homepageContent": "Homepage",
+    "valuesContent": "Homepage values",
+    "processContent": "How it works",
+    "contactContent": "Text beside the enquiry form on the homepage",
+    "itemTitle": "Heading {n}",
+    "itemText": "Text {n}",
+    "motto": "Tagline",
+    "contactIntro": "Form introduction",
+    "contactKicker": "Text above the form heading",
+    "galleryFilters": "Show gallery filters",
+    "decorativeCard": "Decorative ceramics",
+    "contactLead": "Highlighted call to action",
+    "contactBody": "Text beside the form",
+    "bandHeadingA": "Call to action heading, line one",
+    "bandHeadingB": "Call to action heading, line two",
+    "bandText": "Call to action text",
+    "bandButton": "Call to action button",
+    "sectionPlacement": "If you hide the About me page, the process section appears on the homepage when enabled.",
+    "useAsCover": "Use as cover",
+    "noPhoto": "No photo",
+    "invalidPublicLinks": "Website links must start with http:// or https://.",
+    "invalidPublicEmail": "Enter a valid contact email address.",
+    "editGalleryPhotos": "Edit photos",
+    "galleryEmpty": "There are no photos in the gallery yet.",
+    "galleryPhotoCount": "Photos: {count}",
+    "selectGalleryService": "Choose a type of work.",
+    "galleryNeedsPhoto": "Add at least one photo.",
+    "galleryEditorHint": "The selected type of work appears as a label on each photo.",
+    "adminNavigation": "Main administration menu",
+    "dashboardIntro": "What would you like to change? Choose a task and save when you’re done.",
+    "quickGalleryHint": "Add photos of completed work and choose the type of work.",
+    "changeHero": "Change homepage photo",
+    "quickHeroHint": "Choose the photo that appears on the homepage.",
+    "editAbout": "Edit About me",
+    "quickAboutHint": "Edit your introduction in either language and change your portrait.",
+    "editContact": "Edit contact details",
+    "quickContactHint": "Change the phone number, email address or social links.",
+    "settingsIntro": "Choose what you want to change, then use the Save changes button at the bottom.",
+    "mediaTab": "Images",
+    "textTab": "Text",
+    "contactTab": "Contact",
+    "sectionsTab": "Sections",
+    "contactSettingsHint": "These details and links appear on the website.",
+    "chooseImage": "Choose an image",
+    "defaultImage": "Default image",
+    "changePortrait": "Change portrait",
+    "textLanguage": "Language of the website text",
+    "textLanguageHint": "Choose the language of the text you want to edit.",
+    "savedHint": "All changes are saved.",
+    "unsavedChanges": "You have unsaved changes.",
+    "saving": "Saving …",
+    "galleryListHint": "Add new photos or edit ones you’ve already uploaded.",
+    "galleryPhotoHelp": "Choose one or more photos or drop them here. JPG, PNG or WebP, up to 10 MB per photo.",
+    "chooseGalleryFiles": "Choose photos",
+    "takeGalleryPhoto": "Take a photo",
+    "showGalleryPhotos": "Show on the website",
+    "hiddenGalleryHint": "This type of work is hidden. The photos will appear when you show it again in Services.",
+    "savePublish": "Save and publish",
+    "saveDraft": "Save as draft",
+    "leaveGalleryConfirm": "Your gallery changes haven’t been saved. Leave the editor?",
+    "aboutTagline": "Tagline on the About me page",
+    "aboutCallToAction": "Contact call to action on the About me page",
+    "openTaglinePreview": "View tagline on the website",
+    "openCallToActionPreview": "View call to action on the website",
+    "openContactPreview": "View enquiry form on the website",
+    "saveBeforePreview": "Save your changes before opening the preview.",
+    "openAboutPreview": "View About me",
+    "aboutEditorHint": "Choose a language, edit the text and save your changes. View About me opens the page in the same language.",
+    "aboutHiddenHint": "About me is hidden. Turn it on in Sections and save your changes.",
+    "saveConflict": "The same item changed in another tab. Review your changes before saving again.",
+    "saveFailed": "Your changes could not be saved. Check the information and try again.",
+    "keepDraft": "Keep my edits",
+    "useSaved": "Use saved version",
+    "recoveredDraft": "Unsaved changes were recovered from this tab.",
+    "backupTitle": "Demo backup",
+    "backupHint": "Take saved content, photos and drafts to another browser. The file also contains private gallery drafts.",
+    "exportBackup": "Download backup",
+    "importBackup": "Import backup",
+    "replaceBackup": "Importing replaces the current content and unsaved edits. Continue?",
+    "backupInvalid": "The backup could not be read. Choose a valid demo backup file.",
+    "backupRestored": "Backup restored.",
+    "photoAltSl": "Photo description (Slovenian)",
+    "photoAltEn": "Photo description (English)",
+    "publicEmailHint": "Public contact in the footer. The demo form does not send email.",
+    "galleryLimit": "You can add up to 60 photos per group.",
+    "imagesSkipped": "Photos that could not be added: {count}. Check their format and size.",
+    "backupTooLarge": "The backup exceeds the 300 MB limit.",
+    "storageWarning": "Your browser could not save the changes. They will be lost when you refresh. Download a backup before closing the page.",
+    "deleteService": "Delete service",
+    "deleteServiceConfirm": "Remove this service? It will be deleted when you save your changes.",
+    "serviceInUse": "Photos in the gallery use this service. Move them to another service or delete them first.",
+    "discardChanges": "Discard changes",
+    "discardConfirm": "Discard unsaved changes on this page?",
+    "emptyTextHint": "Leave a field blank to use its default text. A blank About me text stays blank.",
+    "invalidPublicPhone": "Enter a valid phone number or leave the field blank.",
+    "serviceAreaSl": "Service area (Slovenian)",
+    "serviceAreaEn": "Service area (English)"
+  },
+  "cs": {
+    "prototype": "NÁHLED",
+    "sampleNotice": "Místní náhled. Změny se projeví v tomto prohlížeči.",
+    "preview": "Náhled",
+    "previewWeb": "Web",
+    "loginHeading": "Náhled administrace",
+    "email": "E-mail",
+    "signIn": "Začít upravovat",
+    "sampleLogin": "Tady můžete přidávat fotky a upravovat obsah webu.",
+    "administration": "Administrace",
+    "openWebsite": "Otevřít web",
+    "signOut": "Ukončit náhled administrace",
+    "back": "Zpět",
+    "newProject": "Přidat fotky",
+    "publishChecklist": "Údaje ke kontrole s majitelem",
+    "complete": "hotovo",
+    "completeAction": "Doplnit",
+    "visit": "Prohlídka",
+    "status": "Stav",
+    "call": "Zavolat",
+    "remove": "Odebrat",
+    "edit": "Upravit",
+    "scope": "Rozsah prací",
+    "description": "Popis",
+    "serviceType": "Druh práce",
+    "photos": "Fotky",
+    "removePhoto": "Odebrat fotku",
+    "cover": "Titulní fotka",
+    "save": "Uložit",
+    "serviceOrder": "Pořadí v seznamu určuje pořadí na webu. Fotky přidáte v Galerii.",
+    "addService": "Přidat službu",
+    "discardService": "Zrušit přidání",
+    "serviceNamesRequired": "Vyplňte název služby ve slovinštině i angličtině.",
+    "moveUp": "Posunout nahoru",
+    "moveDown": "Posunout dolů",
+    "photo": "Fotka",
+    "saveChanges": "Uložit změny",
+    "delete": "Smazat",
+    "businessContact": "Firemní a kontaktní údaje",
+    "websiteCopy": "Texty na webu",
+    "websiteSections": "Sekce webu",
+    "interfaceLanguage": "Jazyk administrace",
+    "all": "Vše",
+    "dashboard": "Přehled",
+    "projects": "Galerie",
+    "services": "Služby",
+    "settings": "Nastavení webu",
+    "settingsShort": "Nastavení",
+    "desktop": "Počítač",
+    "mobile": "Telefon",
+    "phone": "Telefon",
+    "heroTitle": "Úvodní nadpis",
+    "heroText": "Úvodní text",
+    "about": "O mně",
+    "published": "Zveřejněno",
+    "draft": "Koncept",
+    "projectSaved": "Fotky byly uloženy",
+    "cancel": "Zrušit",
+    "deleteConfirm": "Chcete tyto fotky smazat?",
+    "projectDeleted": "Fotky byly smazány",
+    "visible": "Viditelné",
+    "hidden": "Skryté",
+    "changesSaved": "Změny byly uloženy",
+    "process": "Jak probíhá spolupráce",
+    "aboutPhoto": "Fotka v sekci „O mně“",
+    "realPhotoOnly": "Použijte vlastní fotku.",
+    "lightMode": "Světlý režim",
+    "darkMode": "Tmavý režim",
+    "serviceListConfirmed": "✓ Seznam služeb potvrzen",
+    "confirmServices": "Potvrdit seznam služeb",
+    "businessAddress": "Sídlo firmy",
+    "companyNumbers": "Registrační a daňové číslo",
+    "socialLinks": "Odkazy na Facebook a Instagram",
+    "aboutInBothLanguages": "Text „O mně“ ve slovinštině a angličtině",
+    "threeProjects": "Alespoň 3 zveřejněné fotky",
+    "publishedCount": "Zveřejněno: ",
+    "serviceListReady": "Potvrzený seznam služeb",
+    "privacyPolicy": "Zásady ochrany osobních údajů",
+    "transparentLogo": "Logo s průhledným pozadím (PNG nebo WebP)",
+    "logoChecklistHint": "Zaškrtněte, až bude logo připravené ke zveřejnění.",
+    "brand": "Název firmy",
+    "legalName": "Oficiální název",
+    "address": "Adresa",
+    "addressExample": "Ulice, číslo domu, PSČ, obec",
+    "registrationNumber": "Registrační číslo",
+    "taxNumber": "Daňové identifikační číslo",
+    "serviceArea": "Oblast působnosti",
+    "facebookLink": "Odkaz na Facebook",
+    "instagramLink": "Odkaz na Instagram",
+    "privacyLink": "Odkaz na zásady ochrany osobních údajů",
+    "privacyHint": "Zadejte odkaz na zveřejněné zásady ochrany osobních údajů.",
+    "appearance": "Vzhled webu",
+    "appearanceHint": "Vyberte obrázek ve formátu JPG, PNG nebo WebP do 10 MB. Úpravu potvrďte tlačítkem Uložit změny.",
+    "heroImage": "Úvodní fotka",
+    "brandImage": "Logo",
+    "ownerImage": "Fotka pro sekci „O mně“",
+    "restoreDefault": "Obnovit výchozí obrázek",
+    "readingImage": "Načítám fotku…",
+    "imageType": "Vyberte platný soubor JPG, PNG nebo WebP.",
+    "imageSize": "Fotka může mít nejvýše 10 MB.",
+    "imageReadFailed": "Fotku se nepodařilo načíst.",
+    "sessionSave": "Změny se zobrazí v tomto náhledu. Po obnovení stránky se ztratí.",
+    "openPreview": "Zobrazit web",
+    "ctaText": "Text poptávkového tlačítka",
+    "contactTitle": "Nadpis poptávkového formuláře",
+    "valuesSection": "Hodnoty na úvodní stránce",
+    "homepageContent": "Úvodní stránka",
+    "valuesContent": "Hodnoty na úvodní stránce",
+    "processContent": "Průběh spolupráce",
+    "contactContent": "Text vedle formuláře na úvodní stránce",
+    "itemTitle": "Nadpis {n}",
+    "itemText": "Text {n}",
+    "motto": "Slogan",
+    "contactIntro": "Úvod k formuláři",
+    "contactKicker": "Text nad nadpisem formuláře",
+    "galleryFilters": "Zobrazit filtry v galerii",
+    "decorativeCard": "Dekorativní keramika",
+    "contactLead": "Zvýrazněný text vedle formuláře",
+    "contactBody": "Text vedle formuláře",
+    "bandHeadingA": "Nadpis výzvy, první řádek",
+    "bandHeadingB": "Nadpis výzvy, druhý řádek",
+    "bandText": "Text výzvy",
+    "bandButton": "Text tlačítka ve výzvě",
+    "sectionPlacement": "Pokud skryjete stránku „O mně“, zapnutá sekce s průběhem spolupráce se zobrazí na úvodní stránce.",
+    "useAsCover": "Použít jako titulní fotku",
+    "noPhoto": "Bez fotky",
+    "invalidPublicLinks": "Odkaz musí začínat na http:// nebo https://.",
+    "invalidPublicEmail": "Zadejte platnou kontaktní e-mailovou adresu.",
+    "editGalleryPhotos": "Upravit fotky",
+    "galleryEmpty": "V galerii zatím nejsou žádné fotky.",
+    "galleryPhotoCount": "Počet fotek: {count}",
+    "selectGalleryService": "Vyberte druh práce.",
+    "galleryNeedsPhoto": "Přidejte alespoň jednu fotku.",
+    "galleryEditorHint": "Vybraný druh práce se zobrazí jako štítek u každé fotky.",
+    "adminNavigation": "Hlavní menu administrace",
+    "dashboardIntro": "Co chcete upravit? Vyberte úkol a po dokončení uložte změny.",
+    "quickGalleryHint": "Přidejte fotky hotové zakázky a vyberte druh práce.",
+    "changeHero": "Vyměnit úvodní fotku",
+    "quickHeroHint": "Vyberte fotku, která se zobrazí na úvodní stránce.",
+    "editAbout": "Upravit „O mně“",
+    "quickAboutHint": "Upravte představení ve slovinštině či angličtině nebo vyměňte portrét.",
+    "editContact": "Upravit kontakty",
+    "quickContactHint": "Změňte telefon, e-mail nebo odkazy na Facebook a Instagram.",
+    "settingsIntro": "Vyberte, co chcete změnit. Pak úpravy uložte tlačítkem dole.",
+    "mediaTab": "Obrázky",
+    "textTab": "Texty",
+    "contactTab": "Kontakt",
+    "sectionsTab": "Sekce",
+    "contactSettingsHint": "Tyto údaje a odkazy se zobrazují na webu.",
+    "chooseImage": "Vybrat obrázek",
+    "defaultImage": "Výchozí obrázek",
+    "changePortrait": "Vyměnit portrét",
+    "textLanguage": "Jazyk textů na webu",
+    "textLanguageHint": "Vyberte, jestli chcete upravit slovinské, nebo anglické texty webu.",
+    "savedHint": "Všechny změny jsou uloženy.",
+    "unsavedChanges": "Máte neuložené změny.",
+    "saving": "Ukládám…",
+    "galleryListHint": "Přidejte nové fotky nebo upravte ty, které jste už nahráli.",
+    "galleryPhotoHelp": "Vyberte jednu nebo více fotek nebo je přetáhněte sem. Každá fotka může mít až 10 MB a musí být ve formátu JPG, PNG nebo WebP.",
+    "chooseGalleryFiles": "Vybrat fotky",
+    "takeGalleryPhoto": "Vyfotit",
+    "showGalleryPhotos": "Zobrazit na webu",
+    "hiddenGalleryHint": "Tento druh práce je na webu skrytý. Fotky se objeví, až ho v sekci Služby znovu zapnete.",
+    "savePublish": "Uložit a zveřejnit",
+    "saveDraft": "Uložit jako koncept",
+    "leaveGalleryConfirm": "Změny fotek zatím nejsou uložené. Chcete odejít z úprav?",
+    "aboutTagline": "Slogan na stránce „O mně“",
+    "aboutCallToAction": "Výzva ke kontaktu na stránce „O mně“",
+    "openTaglinePreview": "Zobrazit slogan na webu",
+    "openCallToActionPreview": "Zobrazit výzvu na webu",
+    "openContactPreview": "Zobrazit formulář na webu",
+    "saveBeforePreview": "Před zobrazením náhledu uložte změny.",
+    "openAboutPreview": "Zobrazit „O mně“",
+    "aboutEditorHint": "Vyberte jazyk textu, upravte ho a uložte změny. Tlačítko Zobrazit „O mně“ otevře stránku ve stejném jazyce.",
+    "aboutHiddenHint": "Stránka „O mně“ je skrytá. Zapněte ji v nastavení Sekce a uložte změny.",
+    "saveConflict": "Stejný údaj se mezitím změnil v jiné kartě. Před dalším uložením změny zkontrolujte.",
+    "saveFailed": "Změny se nepodařilo uložit. Zkontrolujte údaje a zkuste to znovu.",
+    "keepDraft": "Ponechat moje změny",
+    "useSaved": "Použít uloženou verzi",
+    "recoveredDraft": "Obnovili jsme neuložené změny z této karty.",
+    "backupTitle": "Záloha náhledu",
+    "backupHint": "Přeneste uložený obsah a fotky do jiného prohlížeče. Záloha obsahuje i neveřejné koncepty galerie.",
+    "exportBackup": "Stáhnout zálohu",
+    "importBackup": "Načíst zálohu",
+    "replaceBackup": "Načtením zálohy nahradíte současný obsah i neuložené změny. Chcete pokračovat?",
+    "backupInvalid": "Zálohu se nepodařilo načíst. Vyberte platný soubor se zálohou náhledu.",
+    "backupRestored": "Záloha byla obnovena.",
+    "photoAltSl": "Popis fotky ve slovinštině",
+    "photoAltEn": "Popis fotky v angličtině",
+    "publicEmailHint": "Veřejný e-mail v zápatí webu. Poptávkový formulář v náhledu e-maily neposílá.",
+    "galleryLimit": "Do jedné skupiny můžete přidat až 60 fotek.",
+    "imagesSkipped": "Počet fotek, které se nepodařilo přidat: {count}. Zkontrolujte formát a velikost.",
+    "backupTooLarge": "Záloha překračuje limit 300 MB.",
+    "storageWarning": "Prohlížeč změny nemohl uložit. Po obnovení stránky se ztratí. Před zavřením stránky si stáhněte zálohu.",
+    "deleteService": "Smazat službu",
+    "deleteServiceConfirm": "Odebrat tuto službu? Smaže se po uložení změn.",
+    "serviceInUse": "Tuto službu používají fotky v galerii. Nejdřív je přeřaďte nebo smažte.",
+    "discardChanges": "Zahodit změny",
+    "discardConfirm": "Zahodit neuložené změny na této stránce?",
+    "emptyTextHint": "Prázdné pole použije výchozí text. Prázdný text „O mně“ zůstane prázdný.",
+    "invalidPublicPhone": "Zadejte platné telefonní číslo nebo nechte pole prázdné.",
+    "serviceAreaSl": "Oblast působnosti (slovinsky)",
+    "serviceAreaEn": "Oblast působnosti (anglicky)"
+  }
+};
+const COMPANY = [
+  ['brand', 'brand', 'Mr. Keramika'], ['legal', 'legalName', 'Roman Urek s.p.'],
+  ['address', 'address', '', 'addressExample'], ['reg', 'registrationNumber', ''], ['vat', 'taxNumber', ''],
+  ['phone', 'phone', '+386 40 788 550', '', 'tel'], ['email', 'email', 'mr.keramika@gmail.com', '', 'email', 'publicEmailHint'],
+  ['area', 'serviceAreaSl', '', 'Gorenjska regija'], ['areaEn', 'serviceAreaEn', '', 'Gorenjska region'],
+  ['fb', 'facebookLink', "https://www.facebook.com/profile.php?id=61575651567635", 'https://facebook.com/…', 'url'], ['ig', 'instagramLink', '', 'https://instagram.com/…', 'url'],
+  ['privacy', 'privacyLink', '', 'https://…', 'url', 'privacyHint'],
+];
+const ICON = {
+  dash: 'M4 4h7v9H4zM13 4h7v5h-7zM13 11h7v9h-7zM4 15h7v5H4z',
+  proj: 'M3 5h18v14H3zM3 15l5-5 4 4 3-3 6 6M15.5 9a1.5 1.5 0 1 0 0-.01',
+  svc: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z',
+  set: 'M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6M19 12l2-1-1-3-2 .2-1.5-1.5L16.7 4l-3-1-1 2h-2l-1-2-3 1 .2 2.2L5.4 7.7 3.2 7.5l-1 3L4 12l-1.8 1.5 1 3 2.2-.2 1.5 1.5-.2 2.2 3 1 1-2h2l1 2 3-1-.2-2.2 1.5-1.5 2.2.2 1-3z',
+};
+
+function validPublicLink(value) {
+  if (!/^https?:\/\//i.test(value)) return false;
+  try { return !!new URL(value).hostname; }
+  catch { return false; }
+}
+
+class Component extends DCLogic {
+  state = {
+    uiLang: 'sl', page: 'dash', view: 'desktop', w: window.innerWidth, dark: false, loggedIn: false, svcConfirmed: false, manual: { logo: false },
+    projects: [], ed: null, edBase: undefined, galleryAttempted: false,
+    settingsPanel: 'media', textFocus: 'home', openTextGroups: ['home'], contactIssue: null,
+    savedSettings: demoSettings({}), saving: false, saveResult: null, saveError: '', recovered: false, storageWarning: false,
+    ...demoSettings({}), txLang: 'sl', siteReady: false, mediaBusy: false, serviceIssue: null,
+    toast: '', photoDragging: false,
+  };
+  rootRef = React.createRef();
+  stripRef = React.createRef();
+  componentDidMount() {
+    const el = this.rootRef.current;
+    const strip = this.stripRef.current;
+    if (el && strip && window.ResizeObserver) {
+      this.ro = new ResizeObserver(() => {
+        cancelAnimationFrame(this.layoutFrame);
+        this.layoutFrame = requestAnimationFrame(() => {
+          const height = strip.offsetHeight + 'px';
+          if (el.style.getPropertyValue('--admin-strip') !== height) el.style.setProperty('--admin-strip', height);
+          const width = el.clientWidth;
+          if (width && width !== this.state.w) this.setState({ w: width });
+        });
+      });
+      this.ro.observe(el);
+      this.ro.observe(strip);
+    }
+    this.onSiteMessage = event => {
+      if (event.source !== window.parent || !event.data) return;
+      const data = event.data;
+      if (data.mrkSite === 'state') {
+        this.latestSite = data.site;
+        this.setState(s => ({
+          ...this.receiveSite(s, data.site, data.draft),
+          ...(!s.siteReady && data.prefs ? {
+            uiLang: data.prefs.uiLang || s.uiLang,
+            dark: data.prefs.dark ?? window.matchMedia('(prefers-color-scheme: dark)').matches,
+            svcConfirmed: !!data.prefs.svcConfirmed,
+            manual: { logo: !!data.prefs.logoReady },
+            loggedIn: !!data.prefs.loggedIn,
+          } : {}),
+        }));
+      }
+      if (data.mrkSite === 'saved') {
+        if (!this.pendingSave && this.timedOutSave?.id === data.id) this.pendingSave = this.timedOutSave;
+        if (this.pendingSave?.id === data.id) this.saved(data);
+      }
+    };
+    window.addEventListener('message', this.onSiteMessage);
+    window.addEventListener('dragover', blockFileDrop);
+    window.addEventListener('drop', blockFileDrop);
+    window.parent.postMessage({ mrkSite: 'request' }, '*');
+  }
+
+  componentWillUnmount() {
+    this.ro && this.ro.disconnect();
+    cancelAnimationFrame(this.layoutFrame);
+    window.removeEventListener('message', this.onSiteMessage);
+    window.removeEventListener('dragover', blockFileDrop);
+    window.removeEventListener('drop', blockFileDrop);
+    clearTimeout(this.saveTimeout);
+    clearTimeout(this.tt);
+  }
+
+  receiveSite(state, site, draft, submitted = []) {
+    const latest = demoSettings(site);
+    const edits = state.siteReady
+      ? settingsChanges(overlaySettings(state.savedSettings, submitted), state)
+      : (draft?.edits || []);
+    const restored = !state.siteReady && !!draft;
+    return {
+      ...overlaySettings(latest, edits),
+      savedSettings: overlaySettings(latest, edits, 'before'),
+      siteReady: true,
+      projects: site.projects || [],
+      ...(restored ? {
+        ed: draft.ed || null, edBase: draft.edBase,
+        page: draft.ed ? 'projects' : draft.page === 'services' ? 'services' : 'settings',
+        settingsPanel: ['media', 'text', 'contact', 'sections'].includes(draft.panel) ? draft.panel : 'media',
+        textFocus: draft.textFocus || 'home',
+        openTextGroups: Array.isArray(draft.openTextGroups) ? draft.openTextGroups : ['home'],
+        recovered: true,
+      } : {}),
+    };
+  }
+
+  componentDidUpdate() {
+    const s = this.state;
+    const prevState = this.previousState;
+    this.previousState = s;
+    if (s.siteReady && !prevState?.siteReady) document.documentElement.removeAttribute('data-opening');
+    if (s.siteReady && s.uiLang !== (prevState?.siteReady ? prevState.uiLang : undefined)) {
+      document.documentElement.lang = s.uiLang;
+      document.title = 'Mr. Keramika – ' + ADMIN_TEXT[s.uiLang].administration;
+      window.parent.postMessage({ mrkLanguage: s.uiLang }, '*');
+    }
+    if (s.siteReady && prevState) {
+      if (prevState.siteReady && ['uiLang', 'dark', 'loggedIn', 'svcConfirmed', 'manual'].some(key => s[key] !== prevState[key])) {
+        window.parent.postMessage({ mrkPrefs: {
+          uiLang: s.uiLang, dark: s.dark, loggedIn: s.loggedIn, svcConfirmed: s.svcConfirmed, logoReady: s.manual.logo,
+        } }, '*');
+      }
+    }
+    if (!s.siteReady || (prevState && SETTINGS_GROUPS.every(key => s[key] === prevState[key]) &&
+      s.ed === prevState.ed && s.savedSettings === prevState.savedSettings &&
+      s.page === prevState.page && s.settingsPanel === prevState.settingsPanel)) return;
+    this.persistDraft();
+  }
+
+  hasProjectDraft(s) {
+    if (!s.ed) return false;
+    if (s.ed.isNew) return !!(s.ed.type || s.ed.photos.length || !s.ed.published);
+    const { type, published, photos } = s.ed;
+    return !s.edBase || type !== s.edBase.type || published !== s.edBase.published || !sameValue(photos, s.edBase.photos);
+  }
+
+  persistDraft() {
+    const s = this.state;
+    const edits = settingsChanges(s.savedSettings, s);
+    const ed = this.hasProjectDraft(s) ? s.ed : null;
+    const draft = edits.length || ed ? {
+      edits, ed, edBase: ed ? s.edBase : undefined, page: s.page, panel: s.settingsPanel,
+      textFocus: s.textFocus, openTextGroups: s.openTextGroups,
+    } : null;
+    if (draft || this.draftSent) window.parent.postMessage({ mrkSite: 'draft', draft }, '*');
+    this.draftSent = !!draft;
+  }
+
+  saveSite(data, message, submitted = []) {
+    const { siteReady, mediaBusy, page, ed } = this.state;
+    if (!siteReady || mediaBusy || this.pendingSave) return;
+    const id = this.saveSequence = (this.saveSequence || 0) + 1;
+    this.timedOutSave = null;
+    this.pendingSave = { id, page, submitted, editor: data.project ? ed : null, restore: !!data.backup };
+    this.setState({ saving: true, saveError: '' });
+    this.saveTimeout = setTimeout(() => {
+      this.timedOutSave = this.pendingSave;
+      this.pendingSave = null;
+      this.setState({ saving: false, saveError: 'saveFailed' });
+    }, 20000);
+    window.parent.postMessage({ mrkSite: data.backup ? 'restore' : 'save', ...data, message, id }, '*');
+  }
+
+  saved(data) {
+    const pending = this.pendingSave;
+    clearTimeout(this.saveTimeout);
+    this.timedOutSave = null;
+    this.pendingSave = null;
+    this.latestSite = data.site;
+    this.setState(s => {
+      if (data.error) return {
+        ...this.receiveSite(s, data.site), saving: false, saveError: data.error,
+      };
+      const settings = pending.restore
+        ? { ...demoSettings(data.site), savedSettings: demoSettings(data.site), projects: data.site.projects }
+        : this.receiveSite(s, data.site, undefined, pending.submitted);
+      const close = pending.restore || (pending.editor && s.ed === pending.editor);
+      return {
+        ...settings, ...(close ? { ed: null, edBase: undefined } : {}),
+        ...(!close && pending.editor && s.ed ? { edBase: data.site.projects.find(item => item.id === s.ed.id) } : {}),
+        saving: false, recovered: false, saveError: '', storageWarning: !data.stored,
+        saveResult: { page: pending.page, key: data.stored ? data.message : 'sessionSave' },
+      };
+    }, () => {
+      this.persistDraft();
+      if (pending.editor && !data.error && !this.state.ed) this.focusPage();
+    });
+  }
+
+  resolveConflict(keep) {
+    const site = this.latestSite;
+    if (!site) return;
+    this.setState(s => {
+      const latest = demoSettings(site);
+      const edits = keep ? settingsChanges(s.savedSettings, s) : [];
+      const ed = keep ? s.ed : null;
+      return {
+        ...overlaySettings(latest, edits), savedSettings: latest,
+        projects: site.projects || [], ed,
+        edBase: ed ? site.projects.find(item => item.id === ed.id) : undefined,
+        saveError: '', saveResult: null, recovered: false,
+      };
+    }, () => this.persistDraft());
+  }
+
+  downloadBackup(site) {
+    let backup;
+    try {
+      backup = new Blob([JSON.stringify({ format: 'mrk-demo', version: 1, site })], { type: 'application/json' });
+    } catch {
+      return this.setState({ saveError: 'backupTooLarge' });
+    }
+    if (backup.size > BACKUP_MAX_BYTES) return this.setState({ saveError: 'backupTooLarge' });
+    const url = URL.createObjectURL(backup);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = 'mr-keramika-zaloga.json';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 30000);
+  }
+
+  async importBackup(event) {
+    const [file] = this.filesFrom(event.currentTarget);
+    if (!file) return;
+    try {
+      if (file.size > BACKUP_MAX_BYTES) return this.setState({ saveError: 'backupTooLarge' });
+      const backup = JSON.parse(await file.text());
+      if (!parseDemoBackup(backup)) throw new Error('Invalid backup');
+      if (window.confirm(ADMIN_TEXT[this.state.uiLang].replaceBackup)) {
+        this.saveSite({ backup }, 'backupRestored');
+      }
+    } catch { this.setState({ saveError: 'backupInvalid' }); }
+  }
+
+  filesFrom(input) {
+    const files = Array.from(input.files || []);
+    input.value = '';
+    return files;
+  }
+
+  async readImages(files, single = false) {
+    if (!files.length || this.state.mediaBusy) return [];
+    this.setState({ mediaBusy: true });
+    try {
+      const results = await Promise.allSettled((single ? files.slice(0, 1) : files).map(async file => {
+        if (!/^image\/(jpeg|png|webp)$/.test(file.type)) throw new Error('imageType');
+        if (file.size > 10000000) throw new Error('imageSize');
+        const url = await new Promise((resolve, reject) => {
+          const reader = new FileReader();
+          reader.onload = () => resolve(reader.result);
+          reader.onerror = reject;
+          reader.readAsDataURL(file);
+        });
+        const image = new Image();
+        image.src = url;
+        try { await image.decode(); }
+        catch { throw new Error('imageType'); }
+        const { naturalWidth: width, naturalHeight: height } = image;
+        if (width * height > 40_000_000) throw new Error('imageSize');
+        const scale = Math.min(1, 1800 / Math.max(width, height));
+        if (scale < 1 || file.size > 256_000) {
+          const canvas = document.createElement('canvas');
+          canvas.width = Math.max(1, Math.round(width * scale));
+          canvas.height = Math.max(1, Math.round(height * scale));
+          canvas.getContext('2d').drawImage(image, 0, 0, canvas.width, canvas.height);
+          let optimized = canvas.toDataURL('image/webp', 0.86);
+          if (!optimized.startsWith('data:image/webp') && file.type === 'image/jpeg') {
+            optimized = canvas.toDataURL('image/jpeg', 0.86);
+          }
+          if (validImageData(optimized) && (scale < 1 || optimized.length < url.length)) {
+            return { url: optimized, name: file.name.slice(0, 300) };
+          }
+        }
+        return { url, name: file.name.slice(0, 300) };
+      }));
+      const loaded = results.filter(result => result.status === 'fulfilled').map(result => result.value);
+      const failed = results.filter(result => result.status === 'rejected');
+      if (failed.length) {
+        const reason = failed[0].reason?.message;
+        const error = ['imageType', 'imageSize'].includes(reason) ? reason : 'imageReadFailed';
+        this.flash(loaded.length ? 'imagesSkipped' : error, failed.length);
+      }
+      return loaded;
+    } finally {
+      this.setState({ mediaBusy: false });
+    }
+  }
+
+  async addProjectPhotos(files) {
+    const project = this.state.ed;
+    if (!project) return;
+    const photos = await this.readImages(files);
+    const current = this.state.ed;
+    if (!photos.length || current?.id !== project.id || current.isNew !== project.isNew) return;
+    if (photos.length + current.photos.length > 60) return this.flash('galleryLimit');
+    this.setState({ ed: { ...current, photos: [...current.photos, ...photos] } });
+  }
+
+  async selectSiteImage(key, input) {
+    const [photo] = await this.readImages(this.filesFrom(input), true);
+    if (photo) this.setState(s => ({
+      appearance: { ...s.appearance, [key]: photo.url },
+      sections: key === 'owner' ? { ...s.sections, aboutPhoto: true } : s.sections,
+    }));
+  }
+
+  flash(key, count) { this.setState({ toast: { key, count } }); clearTimeout(this.tt); this.tt = setTimeout(() => this.setState({ toast: '' }), 4400); }
+  focusPage() {
+    window.scrollTo({ top: 0 });
+    this.rootRef.current?.querySelector('.admin-page-title')?.focus({ preventScroll: true });
+  }
+  leaveGalleryEditor() {
+    const { ed, mediaBusy, uiLang } = this.state;
+    if (!ed) return true;
+    return !(mediaBusy || this.hasProjectDraft(this.state)) || window.confirm(ADMIN_TEXT[uiLang].leaveGalleryConfirm);
+  }
+  go(page, options = {}) {
+    if (this.state.saving || !this.leaveGalleryEditor()) return;
+    this.setState({ page, ed: null, edBase: undefined, galleryAttempted: false, toast: '', ...options }, () => this.focusPage());
+  }
+  newProj(photos) {
+    const [high, low] = crypto.getRandomValues(new Uint32Array(2));
+    const id = ((high & 0xfffff) * 4294967296 + low) || 1;
+    this.setState({
+      page: 'projects', galleryAttempted: false, edBase: undefined,
+      ed: { id, type: '', isNew: true, photos, published: true },
+    }, () => this.focusPage());
+  }
+  contactError(key, message) {
+    this.setState({ settingsPanel: 'contact', contactIssue: { key, message } }, () => {
+      requestAnimationFrame(() => this.rootRef.current?.querySelector('#company-' + key)?.focus());
+    });
+  }
+  setEd(key, value) {
+    this.setState(s => ({ ed: { ...s.ed, [key]: value } }));
+  }
+  addService() {
+    const id = Array.from(crypto.getRandomValues(new Uint32Array(2)), part => part.toString(16).padStart(8, '0')).join('');
+    const key = 'service-' + id;
+    this.setState(s => ({ services: [...s.services, { key, sl: '', en: '', visible: true }] }), () => {
+      this.rootRef.current?.querySelector('#service-name-' + key + '-sl')?.focus();
+    });
+  }
+  sw(on) { return { track: on ? '#0097C1' : 'var(--inb)', knob: on ? '25px' : '3px' }; }
+
+  renderVals() {
+    const s = this.state, mobile = s.w < 900;
+    const t = ADMIN_TEXT[s.uiLang];
+    const settingEdits = s.siteReady ? settingsChanges(s.savedSettings, s) : [];
+    const serviceEdits = settingEdits.filter(edit => edit.path.startsWith('services.'));
+    const otherEdits = settingEdits.filter(edit => !edit.path.startsWith('services.'));
+    const sName = key => {
+      const service = s.services.find(item => item.key === key);
+      return service?.[s.uiLang] || service?.sl || service?.en || '';
+    };
+    const NAV = [
+      ['dash', t.dashboard, t.dashboard, ICON.dash],
+      ['projects', t.projects, t.projects, ICON.proj],
+      ['services', t.services, t.services, ICON.svc],
+      ['settings', t.settings, t.settingsShort, ICON.set],
+    ];
+    const navItems = NAV.map(([id, label, short, icon]) => {
+      const on = s.page === id;
+      const dirty = (id === 'services' && !!serviceEdits.length) || (id === 'settings' && !!otherEdits.length);
+      return { label, short, icon, dirty, current: on ? 'page' : undefined, onClick: () => this.go(id), bg: on ? '#13252F' : 'transparent', fg: on ? '#00C2E6' : '#FFFFFF', tabFg: on ? '#00C2E6' : '#9AA3AD' };
+    });
+    const ed = s.ed;
+    const isEdit = s.page === 'projects' && !!ed;
+    const pageTitle = isEdit ? (ed.isNew ? t.newProject : t.editGalleryPhotos) : NAV.find(([id]) => id === s.page)[1];
+    const showBack = isEdit;
+    const photos = ed?.photos || [];
+    const savedServiceKeys = new Set(s.savedSettings.services.map(service => service.key));
+    const galleryServices = s.services.filter(service => savedServiceKeys.has(service.key));
+    const selectedService = galleryServices.find(service => service.key === ed?.type);
+    const edits = s.page === 'services' ? serviceEdits : otherEdits;
+    const hasUnsaved = edits.length > 0;
+    const saveStatus = s.saving ? t.saving
+      : hasUnsaved ? t.unsavedChanges
+      : s.saveResult?.page === s.page ? t[s.saveResult.key] : t.savedHint;
+    const settingsTabs = [
+      ['media', t.mediaTab], ['text', t.textTab], ['contact', t.contactTab], ['sections', t.sectionsTab],
+    ].map(([key, label]) => ({
+      label, on: s.settingsPanel === key,
+      open: () => this.setState({ settingsPanel: key }),
+    }));
+    const companyFields = COMPANY.map(([key, label, , ph, type, hint]) => ({
+      id: 'company-' + key, label: t[label], value: s.company[key], ph: t[ph] || ph || '', type: type || 'text', hint: t[hint] || '',
+      invalid: s.contactIssue?.key === key,
+      error: s.contactIssue?.key === key ? t[s.contactIssue.message] : '',
+      errorId: s.contactIssue?.key === key ? 'company-error-' + key : undefined,
+      onChange: e => {
+        const value = e.target.value;
+        this.setState(st => ({
+          company: { ...st.company, [key]: value },
+          contactIssue: st.contactIssue?.key === key ? null : st.contactIssue,
+        }));
+      },
+    }));
+    const tx = s.texts[s.txLang];
+    const savedText = s.savedSettings.texts[s.txLang];
+    const aboutHidden = s.sections.about === false || s.savedSettings.sections?.about === false;
+    const previewAbout = s.page === 'settings' && s.settingsPanel === 'text' && s.textFocus === 'about';
+    const openPreview = section => window.parent.postMessage({ mrk: 'web', section, language: s.txLang }, '*');
+    const repeatedFields = (name, count) => Array.from({ length: count }, (_, index) => {
+      const n = index + 1;
+      return [
+        [name + n + 'Title', t.itemTitle.replace('{n}', n), 1],
+        [name + n + 'Text', t.itemText.replace('{n}', n), 3],
+      ];
+    }).flat();
+    const textGroups = [
+      [t.homepageContent, [['heroTitle', t.heroTitle, 2], ['heroText', t.heroText, 4], ['heroCta', t.ctaText, 2]], 'home'],
+      [t.decorativeCard, [['decorText', t.heroText, 4], ['decorCta', t.ctaText, 2]], 'decor'],
+      [t.valuesContent, repeatedFields('values', 3), 'values'],
+      [t.about, [['about', t.about, 6]], 'about'],
+      [t.aboutTagline, [['motto', t.motto, 2]], 'slogan', 'about/slogan', t.openTaglinePreview],
+      [t.aboutCallToAction, [['bandA', t.bandHeadingA, 1], ['bandB', t.bandHeadingB, 1], ['bandText', t.bandText, 3], ['ctaQuote', t.bandButton, 1]], 'about-contact', 'about/contact', t.openCallToActionPreview],
+      [t.processContent, [['processTitle', t.processContent, 2], ...repeatedFields('steps', 4)], 'process'],
+      [t.contactContent, [['contactEyebrow', t.contactKicker, 1], ['contactTitle', t.contactTitle, 2], ['contactText1', t.contactIntro, 3], ['contactText2a', t.contactLead, 2], ['contactText2b', t.contactBody, 3]], 'contact', 'contact', t.openContactPreview],
+    ].map(([label, fields, group, section, previewLabel]) => {
+      const hidden = section?.startsWith('about/') && aboutHidden;
+      const dirty = fields.some(([key]) => tx[key] !== savedText[key]);
+      return {
+        sample: group === 'contact' ? tx.contactEyebrow || DEMO_DEFAULTS.texts[s.txLang].contactEyebrow : '',
+        label, about: group === 'about', open: s.openTextGroups.includes(group),
+        onToggle: event => {
+          const open = event.currentTarget.open;
+          this.setState(st => st.openTextGroups.includes(group) === open ? null : {
+            openTextGroups: open ? [...st.openTextGroups, group] : st.openTextGroups.filter(item => item !== group),
+          });
+        },
+        previewLabel, previewDisabled: !s.siteReady || s.saving || hidden || dirty,
+        previewHint: hidden ? t.aboutHiddenHint : dirty ? t.saveBeforePreview : '',
+        openPreview: () => openPreview(section),
+        fields: fields.map(([key, label, rows]) => ({
+          label: label + ' (' + s.txLang.toUpperCase() + ')', rows, value: tx[key] || '',
+          placeholder: key === 'about' ? '' : DEMO_DEFAULTS.texts[s.txLang][key],
+          onChange: e => {
+            const value = e.target.value;
+            this.setState(st => ({
+              textFocus: group,
+              texts: { ...st.texts, [s.txLang]: { ...st.texts[s.txLang], [key]: value } },
+            }));
+          },
+        })),
+      };
+    });
+    return {
+      t,
+      siteSaveDisabled: !s.siteReady || s.mediaBusy || s.saving,
+      settingsSaveDisabled: !hasUnsaved || s.mediaBusy || s.saving,
+      mediaBusy: s.mediaBusy, saving: s.saving, hasUnsaved, saveStatus,
+      storageWarning: s.storageWarning,
+      discardChanges: () => {
+        if (!window.confirm(t.discardConfirm)) return;
+        this.setState(st => {
+          const latest = demoSettings(this.latestSite);
+          const remaining = st.page === 'services' ? otherEdits : serviceEdits;
+          return {
+            ...overlaySettings(latest, remaining),
+            savedSettings: overlaySettings(latest, remaining, 'before'),
+            contactIssue: null, serviceIssue: null, recovered: false, saveResult: null, saveError: '',
+          };
+        });
+      },
+      settingsTabs, aboutHidden,
+      saveError: s.saveError ? t[s.saveError] : '',
+      hasConflict: s.saveError === 'saveConflict',
+      recovered: s.recovered,
+      keepDraft: () => this.resolveConflict(true),
+      useSaved: () => this.resolveConflict(false),
+      backupStatus: s.saveResult?.page === 'dash' ? t[s.saveResult.key] : '',
+      // Start the download during the user's click. WebKit requires this for blob downloads.
+      exportBackup: () => this.downloadBackup(this.latestSite),
+      importBackup: event => this.importBackup(event),
+      previewLabel: previewAbout ? t.openAboutPreview : t.openPreview,
+      aboutPreviewDisabled: previewAbout && (!s.siteReady || aboutHidden || s.saving || tx.about !== savedText.about),
+      previewSettings: () => openPreview(previewAbout ? 'about' : undefined),
+      showSettingsSave: s.page === 'services' || s.page === 'settings',
+      showMobileLogout: mobile && s.page === 'settings',
+      showMediaSettings: s.settingsPanel === 'media',
+      showTextSettings: s.settingsPanel === 'text',
+      showContactSettings: s.settingsPanel === 'contact',
+      showSectionSettings: s.settingsPanel === 'sections',
+      changePortrait: () => this.setState({ settingsPanel: 'media' }, () => {
+        const input = this.rootRef.current?.querySelector('#media-owner input');
+        input?.scrollIntoView({ block: 'center' });
+        input?.focus({ preventScroll: true });
+      }),
+      quickActions: [
+        { label: t.newProject, hint: t.quickGalleryHint, icon: ICON.proj, primary: true, run: () => this.newProj([]) },
+        { label: t.changeHero, hint: t.quickHeroHint, icon: ICON.proj, run: () => this.go('settings', { settingsPanel: 'media' }) },
+        { label: t.editAbout, hint: t.quickAboutHint, icon: 'M4 7h16M4 12h16M4 17h10', run: () => this.go('settings', { settingsPanel: 'text', textFocus: 'about', openTextGroups: ['about'] }) },
+        { label: t.editContact, hint: t.quickContactHint, icon: 'M3 5h18v14H3zM3 5l9 8 9-8', run: () => this.go('settings', { settingsPanel: 'contact' }) },
+      ],
+      mediaFields: [['hero', t.heroImage], ['logo', t.brandImage], ['owner', t.ownerImage]].map(([key, label]) => ({
+        id: 'media-' + key, label, url: s.appearance[key] || (key === 'logo' ? window.__resources?.logo : ''),
+        custom: !!s.appearance[key],
+        empty: key !== 'logo' && !s.appearance[key] && (key === 'owner' ? t.noPhoto : t.defaultImage),
+        select: event => this.selectSiteImage(key, event.currentTarget),
+        reset: () => this.setState(st => ({ appearance: { ...st.appearance, [key]: '' } })),
+      })),
+      interfaceLanguages: [['sl', 'SL', 'Slovenščina'], ['en', 'EN', 'English'], ['cs', 'CZ', 'Čeština']].map(([code, label, name]) => ({
+        code, label, name,
+        active: s.uiLang === code,
+        onClick: () => this.setState({ uiLang: code }),
+      })),
+      rootRef: this.rootRef, stripRef: this.stripRef, noop: e => e && e.preventDefault && e.preventDefault(),
+      viewOpts: [['desktop', t.desktop], ['mobile', t.mobile]].map(([k, label]) => ({ label, onClick: () => this.setState({ view: k }), bg: s.view === k ? '#00C2E6' : 'transparent', fg: s.view === k ? '#0D1B24' : '#EDF7FA' })),
+      frameMax: s.view === 'mobile' ? '390px' : 'none',
+      shellCols: mobile || !s.loggedIn ? 'minmax(0,1fr)' : '248px minmax(0,1fr)', isMobile: mobile, isDesktop: !mobile,
+      mainPad: mobile ? '16px 14px 24px' : '28px clamp(20px,3cqi,40px) 48px',
+      navItems, pageTitle, showBack, noBack: !showBack,
+      goBack: () => this.go('projects'),
+      isProjectList: s.page === 'projects' && !ed, isProjectEdit: isEdit,
+      isServices: s.page === 'services', isSettings: s.page === 'settings',
+      galleryListHint: s.projects.length ? t.galleryListHint : t.galleryEmpty,
+      gallerySaveNotice: s.saving ? t.saving : s.saveResult?.page === 'projects' ? t[s.saveResult.key] : '',
+      projects: [...s.projects].reverse().map(project => {
+        const count = project.photos?.length || 0;
+        return {
+          cover: project.photos?.[0], noCover: !count, typeName: sName(project.type),
+          photoCount: t.galleryPhotoCount.replace('{count}', count),
+          statusLabel: project.published ? t.published : t.draft,
+          stBg: project.published ? '#00C2E6' : '#FFFFFF',
+          onEdit: () => this.setState({ ed: { ...project }, edBase: project, galleryAttempted: false }, () => this.focusPage()),
+        };
+      }),
+      newProject: () => this.newProj([]),
+      ed: ed || {},
+      onEdType: e => this.setEd('type', e.target.value),
+      typeOptions: galleryServices.map(service => ({
+        value: service.key, label: sName(service.key) + (service.visible ? '' : ' (' + t.hidden + ')'),
+      })),
+      hasProjectPhotos: photos.length > 0,
+      missingPhotos: s.galleryAttempted && !photos.length,
+      missingService: s.galleryAttempted && !selectedService,
+      hiddenGalleryService: selectedService?.visible === false && ed.published,
+      gallerySaveLabel: s.saving ? t.saving
+        : !ed?.published ? t.saveDraft
+        : selectedService?.visible === false ? t.saveChanges : t.savePublish,
+      projectPhotos: photos.map((photo, i) => ({
+        ...photo, altSl: photo.altSl || '', altEn: photo.altEn || '', cover: i === 0, extra: i > 0,
+        onAltSl: e => this.setEd('photos', photos.map((item, index) => index === i ? { ...item, altSl: e.target.value } : item)),
+        onAltEn: e => this.setEd('photos', photos.map((item, index) => index === i ? { ...item, altEn: e.target.value } : item)),
+        remove: () => this.setEd('photos', photos.filter((_, index) => index !== i)),
+        makeCover: () => this.setEd('photos', [photo, ...photos.filter((_, index) => index !== i)]),
+      })),
+      onPublish: e => this.setEd('published', e.target.checked),
+      saveProject: () => {
+        if (!photos.length || !selectedService) {
+          this.setState({ galleryAttempted: true }, () => {
+            this.rootRef.current?.querySelector(photos.length ? '#gallery-type' : '#gallery-file')?.focus();
+          });
+          return;
+        }
+        const project = cleanProject(ed);
+        this.saveSite({ project: { id: ed.id, before: s.edBase, after: project } }, 'projectSaved');
+      },
+      delLabel: ed?.isNew ? t.cancel : t.delete,
+      deleteStyle: ed?.isNew ? '' : 'admin-button-danger',
+      deleteProject: () => {
+        if (ed.isNew) return this.go('projects');
+        if (!window.confirm(t.deleteConfirm)) return;
+        this.saveSite({ project: { id: ed.id, before: s.edBase } }, 'projectDeleted');
+      },
+      svcCols: mobile ? 'minmax(0,1fr)' : 'auto minmax(0,1fr) auto',
+      addService: () => this.addService(),
+      services: s.services.map((x, i) => {
+        const set = (k, v) => this.setState(st => ({
+          services: st.services.map(y => y.key === x.key ? { ...y, [k]: v } : y),
+          serviceIssue: st.serviceIssue === x.key ? null : st.serviceIssue,
+        }));
+        const move = d => this.setState(st => { const a = [...st.services], j = i + d; if (j < 0 || j >= a.length) return null; [a[i], a[j]] = [a[j], a[i]]; return { services: a }; });
+        const fieldId = 'service-name-' + x.key;
+        const issue = s.serviceIssue === x.key;
+        const slInvalid = issue && !validServiceName(x.sl);
+        const enInvalid = issue && !validServiceName(x.en);
+        const errorId = fieldId + '-error';
+        const inUse = s.projects.some(project => project.type === x.key);
+        return { ...x,
+          slId: fieldId + '-sl', enId: fieldId + '-en',
+          maxLength: SERVICE_NAME_LIMIT,
+          issue, errorId, slInvalid, enInvalid,
+          slErrorId: slInvalid ? errorId : undefined, enErrorId: enInvalid ? errorId : undefined,
+          unsaved: !savedServiceKeys.has(x.key),
+          deletable: isCustomServiceKey(x.key) && savedServiceKeys.has(x.key),
+          inUse, deleteDisabled: inUse || s.saving,
+          deleteService: () => {
+            if (!inUse && window.confirm(t.deleteServiceConfirm)) {
+              this.setState(st => ({ services: st.services.filter(service => service.key !== x.key) }));
+            }
+          },
+          discard: () => this.setState(st => ({
+            services: st.services.filter(service => service.key !== x.key),
+            serviceIssue: st.serviceIssue === x.key ? null : st.serviceIssue,
+          })),
+          first: i === 0, last: i === s.services.length - 1,
+          upLabel: t.moveUp + ' · ' + sName(x.key), downLabel: t.moveDown + ' · ' + sName(x.key),
+          opacity: x.visible ? 1 : .66, visLabel: x.visible ? t.visible : t.hidden, ...this.sw(x.visible), enBd: x.en ? 'var(--inb)' : '#E0B85C',
+          toggle: () => set('visible', !x.visible), onSl: e => set('sl', e.target.value), onEn: e => set('en', e.target.value), up: () => move(-1), down: () => move(1) };
+      }),
+      saveGeneric: () => {
+        if (!hasUnsaved) return;
+        if (s.page === 'services') {
+          const invalid = s.services.find(service => !validServiceName(service.sl) || !validServiceName(service.en));
+          if (invalid) {
+            const language = validServiceName(invalid.sl) ? 'en' : 'sl';
+            this.setState({ serviceIssue: invalid.key }, () => {
+              this.rootRef.current?.querySelector('#service-name-' + invalid.key + '-' + language)?.focus();
+            });
+            return;
+          }
+        }
+        const normalized = edits.map(edit => {
+          const value = ['company.fb', 'company.ig', 'company.privacy', 'company.email', 'company.phone'].includes(edit.path)
+            ? edit.after.trim() : edit.after;
+          return { ...edit, after: value };
+        });
+        for (const edit of normalized) {
+          const [group, key] = edit.path.split('.');
+          if (group !== 'company' || !edit.after) continue;
+          if (['fb', 'ig', 'privacy'].includes(key) && !validPublicLink(edit.after)) {
+            return this.contactError(key, 'invalidPublicLinks');
+          }
+          if (key === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(edit.after)) {
+            return this.contactError(key, 'invalidPublicEmail');
+          }
+          if (key === 'phone' && !validPhone(edit.after)) {
+            return this.contactError(key, 'invalidPublicPhone');
+          }
+        }
+        this.saveSite({ edits: normalized }, 'changesSaved', edits);
+      },
+      companyFields,
+      txLang: s.txLang,
+      txLangTabs: ['sl', 'en'].map(code => ({
+        code, label: code === 'sl' ? 'Slovenščina' : 'English', active: s.txLang === code,
+        onClick: () => this.setState({ txLang: code }),
+      })),
+      textGroups,
+      sections: [['process', t.process, ''], ['about', t.about, ''], ['aboutPhoto', t.aboutPhoto, t.realPhotoOnly], ['values', t.valuesSection, ''], ['galleryFilters', t.galleryFilters, '']].map(([k, label, hint]) => ({
+        label, hint, on: s.sections[k], ...this.sw(s.sections[k]), toggle: () => this.setState(st => ({ sections: { ...st.sections, [k]: !st.sections[k] } })) })),
+      toast: s.toast ? t[s.toast.key].replace('{count}', s.toast.count) : '',
+      logoSrc: (window.__resources && window.__resources.logo) || 'assets/logo-transparent.png',
+      toWeb: e => { e.preventDefault(); try { window.parent.postMessage({ mrk: 'web' }, '*'); } catch (x) {} },
+      dark: s.dark, toggleDark: () => this.setState({ dark: !s.dark }),
+      themeLabel: s.dark ? t.lightMode : t.darkMode,
+      themeIcon: s.dark ? 'M12 4V2M12 22v-2M4.9 4.9 3.5 3.5M20.5 20.5l-1.4-1.4M4 12H2M22 12h-2M4.9 19.1l-1.4 1.4M20.5 3.5l-1.4 1.4M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8' : 'M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z',
+      th: s.dark
+        ? { sf: '#13252F', bg: '#0A151C', hv: '#18303C', sel: '#0F3A47', ln: '#1E313C', ln2: '#264050', inb: '#3A5361', mt: '#A9B3BC', tx: '#E8EDF0', ok: '#33D1EE', warn: '#F5B83D', danger: '#FFA9A5', scheme: 'dark' }
+        : { sf: '#FFFFFF', bg: '#F1F1F1', hv: '#F7F8F9', sel: '#EAF7FB', ln: '#E1E5E8', ln2: '#D9DDE1', inb: '#C4CBD1', mt: '#4A5862', tx: '#0D1B24', ok: '#006E8E', warn: '#8A5A00', danger: '#A2231B', scheme: 'light' },
+      loggedIn: s.loggedIn, loggedOut: !s.loggedIn,
+      openDemo: () => this.setState({ loggedIn: true, page: s.recovered ? s.page : 'dash' }, () => this.focusPage()),
+      logout: () => {
+        if (this.leaveGalleryEditor()) this.setState({ loggedIn: false, ed: null, edBase: undefined });
+      },
+      isDash: s.page === 'dash',
+      photoDragging: s.photoDragging,
+      allowPhotoDrop: e => {
+        e.preventDefault();
+        if (!s.photoDragging && e.dataTransfer.types.includes('Files')) this.setState({ photoDragging: true });
+      },
+      leavePhotoDrop: e => {
+        if (!e.currentTarget.contains(e.relatedTarget)) this.setState({ photoDragging: false });
+      },
+      dropProjectPhotos: e => {
+        e.preventDefault();
+        this.setState({ photoDragging: false });
+        return this.addProjectPhotos(Array.from(e.dataTransfer.files));
+      },
+      onCapture: e => this.addProjectPhotos(this.filesFrom(e.currentTarget)),
+      svcConfirmLabel: s.svcConfirmed ? t.serviceListConfirmed : t.confirmServices,
+      toggleSvcConfirm: () => this.setState({ svcConfirmed: !s.svcConfirmed }),
+      ...(() => {
+        const c = s.company;
+        const pub = s.projects.filter(project => project.published).reduce((count, project) => count + project.photos.length, 0);
+        const items = [
+          [t.businessAddress, !!c.address, 'settings'], [t.companyNumbers, !!(c.reg && c.vat), 'settings'],
+          [t.socialLinks, !!(c.fb && c.ig), 'settings'], [t.aboutInBothLanguages, !!(s.texts.sl.about && s.texts.en.about), 'settings'],
+          [t.threeProjects, pub >= 3, 'projects', t.publishedCount + pub], [t.serviceListReady, s.svcConfirmed, 'services'],
+          [t.privacyPolicy, !!c.privacy, 'settings'],
+          [t.transparentLogo, s.manual.logo, null, t.logoChecklistHint],
+        ];
+        const done = items.filter(i => i[1]).length;
+        return {
+          ckDone: done, ckTotal: items.length, ckPct: Math.round(done / items.length * 100) + '%',
+          checklist: items.map(([label, ok, page, hint]) => ({ label, hint: hint || '', auto: !!page, cursor: page ? 'default' : 'pointer',
+            bd: ok ? '#0097C1' : 'var(--inb)', bg: ok ? '#0097C1' : 'var(--sf)', tick: ok ? '#FFFFFF' : 'transparent', fg: ok ? 'var(--mt)' : 'var(--tx)', strike: ok ? 'line-through' : 'none',
+            showGo: !ok && !!page,
+            go: () => page && this.go(page, page === 'settings'
+              ? { settingsPanel: label === t.aboutInBothLanguages ? 'text' : 'contact', textFocus: 'about', openTextGroups: ['about'] }
+              : {}),
+            onCheck: () => { if (!page) this.setState(st => ({ manual: { ...st.manual, logo: !st.manual.logo } })); } })),
+        };
+      })(),
+    };
+  }
+}
+</script>
+
+
+</body></html>

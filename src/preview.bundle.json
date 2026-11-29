@@ -1,0 +1,73 @@
+{
+  "ext_resources": [
+    {
+      "id": "web",
+      "uuid": "f0722953-4a8a-418e-8575-612378f38c8b"
+    },
+    {
+      "id": "admin",
+      "uuid": "cff22ffd-81ab-4d21-abb5-b934839c7001"
+    },
+    {
+      "id": "https://unpkg.com/react@18.3.1/umd/react.production.min.js",
+      "uuid": "dd63c8cd-559e-4624-9bf2-144b3b159921"
+    },
+    {
+      "id": "https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js",
+      "uuid": "08c4633c-f912-4c53-94e5-198344c3a8a2"
+    }
+  ],
+  "page_order": [],
+  "manifest": {
+    "f0722953-4a8a-418e-8575-612378f38c8b": {
+      "mime": "text/html",
+      "compressed": true,
+      "source": "web"
+    },
+    "cff22ffd-81ab-4d21-abb5-b934839c7001": {
+      "mime": "text/html",
+      "compressed": true,
+      "source": "admin"
+    },
+    "7d3072c5-7299-4e67-91ee-83ac4047fd86": {
+      "mime": "text/javascript",
+      "compressed": true,
+      "source": "8fe7df74405f3c55.js"
+    },
+    "dd63c8cd-559e-4624-9bf2-144b3b159921": {
+      "mime": "text/javascript",
+      "compressed": true,
+      "source": "d949f1c3687aedad.js"
+    },
+    "08c4633c-f912-4c53-94e5-198344c3a8a2": {
+      "mime": "text/javascript",
+      "compressed": true,
+      "source": "35f4f974f4b2bcd4.js"
+    },
+    "13da9f89-dc0c-4999-86e8-66f6a7d8e509": {
+      "mime": "font/woff2",
+      "compressed": false,
+      "source": "744830a0e77dd14d.woff2"
+    },
+    "1f7dfc1e-6398-42e6-a87c-3b06cfc80838": {
+      "mime": "font/woff2",
+      "compressed": false,
+      "source": "0b00fbd6edcc84cd.woff2"
+    },
+    "a737517d-fd84-474d-b31e-88bf0673d1c2": {
+      "mime": "font/woff2",
+      "compressed": false,
+      "source": "9e2672d100bc36a3.woff2"
+    },
+    "b0dca267-cae9-47b9-9414-16247d963b41": {
+      "mime": "font/woff2",
+      "compressed": false,
+      "source": "920711de9ae96c18.woff2"
+    },
+    "c0a87bf6-8391-47e6-ab23-9534f7d253a5": {
+      "mime": "font/woff2",
+      "compressed": false,
+      "source": "6438d7b8ea9c7c39.woff2"
+    }
+  }
+}

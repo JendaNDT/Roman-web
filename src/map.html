@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Območje dela – Gorenjska</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin="anonymous"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+html,body,#map{margin:0;height:100%;background:#E4E7EA;font-family:'Montserrat',system-ui,sans-serif}
+
+#map-fallback{position:absolute;inset:0;display:grid;place-items:center;margin:0;padding:16px;text-align:center;color:#0D1B24;z-index:650;pointer-events:none;background:rgba(228,231,234,.9)}
+#map-fallback[hidden]{display:none}
+.town{background:#0D1B24;color:#fff;border:0;border-radius:3px;font-weight:700;font-size:12px;padding:3px 7px;box-shadow:none}
+.town:before{display:none}
+.town.main{background:#00C2E6;color:#0D1B24}
+</style>
+</head>
+<body>
+<div id="map" role="region" aria-label="Zemljevid Gorenjske"></div>
+<p id="map-fallback" role="status">Zemljevida trenutno ni mogoče prikazati.</p>
+<script>
+const mapLabels = {
+  sl: {
+    title: 'Območje dela – Gorenjska',
+    label: 'Zemljevid Gorenjske',
+    in: 'Povečajte zemljevid',
+    out: 'Pomanjšajte zemljevid',
+    unavailable: 'Zemljevida trenutno ni mogoče prikazati.',
+    tiles: 'Kartografske podlage © Esri — Esri, HERE, Garmin, © sodelavci OpenStreetMap',
+  },
+  en: {
+    title: 'Service area – Gorenjska',
+    label: 'Map of the Gorenjska region',
+    in: 'Zoom in',
+    out: 'Zoom out',
+    unavailable: 'The map is currently unavailable.',
+    tiles: 'Map tiles © Esri — Esri, HERE, Garmin, © OpenStreetMap contributors',
+  },
+};
+let zoom;
+let map;
+let attribution;
+function updateMapLanguage() {
+  const lang = location.hash === '#en' ? 'en' : 'sl';
+  const text = mapLabels[lang];
+  document.documentElement.lang = lang;
+  document.title = text.title;
+  document.getElementById('map').setAttribute('aria-label', text.label);
+  document.getElementById('map-fallback').textContent = text.unavailable;
+  if (zoom) {
+    for (const [selector, title] of [['.leaflet-control-zoom-in', text.in], ['.leaflet-control-zoom-out', text.out]]) {
+      const control = zoom.getContainer().querySelector(selector);
+      control.title = title;
+      control.setAttribute('aria-label', title);
+    }
+    if (attribution !== text.tiles) {
+      if (attribution) map.attributionControl.removeAttribution(attribution);
+      map.attributionControl.addAttribution(text.tiles);
+      attribution = text.tiles;
+    }
+  }
+}
+window.addEventListener('hashchange', updateMapLanguage);
+updateMapLanguage();
+
+if (typeof L !== 'undefined') {
+const towns = [
+  ['Kranj', 46.2389, 14.3556, true], ['Jesenice', 46.4367, 14.0526], ['Radovljica', 46.3444, 14.1744],
+  ['Škofja Loka', 46.1655, 14.3064], ['Tržič', 46.3636, 14.3105], ['Bled', 46.3683, 14.1146],
+  ['Kranjska Gora', 46.4845, 13.7857], ['Bohinj', 46.2733, 13.9550], ['Železniki', 46.2244, 14.1717],
+  ['Cerklje na Gorenjskem', 46.2544, 14.4878],
+];
+map = L.map('map', { scrollWheelZoom: false, zoomControl: false, attributionControl: true });
+zoom = L.control.zoom().addTo(map);
+attribution = '';
+updateMapLanguage();
+const base = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', { maxZoom: 16 }).addTo(map);
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}', { maxZoom: 16, opacity: .7 }).addTo(map);
+const pts = [];
+towns.forEach(([n, lat, lng, main]) => {
+  pts.push([lat, lng]);
+  L.circleMarker([lat, lng], { radius: main ? 8 : 6, color: '#0D1B24', weight: 2, fillColor: '#00C2E6', fillOpacity: 1 })
+    .addTo(map).bindTooltip(n, { permanent: true, direction: 'right', offset: [8, 0], className: 'town' + (main ? ' main' : '') });
+});
+const fallback = document.getElementById('map-fallback');
+const refreshFallback = () => {
+  const viewport = map.getContainer().getBoundingClientRect();
+  fallback.hidden = Array.from(base.getContainer()?.querySelectorAll('.leaflet-tile-loaded') || []).some(tile => {
+    const bounds = tile.getBoundingClientRect();
+    return bounds.right > viewport.left && bounds.left < viewport.right &&
+      bounds.bottom > viewport.top && bounds.top < viewport.bottom;
+  });
+};
+base.on('tileload tileerror load', refreshFallback);
+map.on('moveend', refreshFallback);
+map.fitBounds(pts, { padding: [28, 28] });
+}
+</script>
+</body>
+</html>

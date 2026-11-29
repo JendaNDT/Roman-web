@@ -1,0 +1,137 @@
+{
+  "appearance": {
+    "hero": "",
+    "logo": "",
+    "owner": ""
+  },
+  "company": {
+    "brand": "Mr. Keramika",
+    "legal": "Roman Urek s.p.",
+    "address": "",
+    "reg": "",
+    "vat": "",
+    "phone": "+386 40 788 550",
+    "email": "mr.keramika@gmail.com",
+    "area": "Gorenjska regija",
+    "areaEn": "Gorenjska region",
+    "fb": "https://www.facebook.com/profile.php?id=61575651567635",
+    "ig": "",
+    "privacy": ""
+  },
+  "texts": {
+    "sl": {
+      "heroTitle": "Keramičarske storitve",
+      "heroText": "Natančno in kakovostno polaganje keramičnih ploščic v notranjih in zunanjih prostorih. Zanesljiva izvedba, strokoven pristop in pozornost do vsake podrobnosti.",
+      "heroCta": "Kontaktirajte me za ponudbo",
+      "motto": "Preciznost v vsaki ploščici",
+      "contactEyebrow": "Kontaktirajte me",
+      "contactTitle": "Zahtevajte ponudbo",
+      "contactText1": "Načrtujete polaganje ploščic, prenovo kopalnice ali poseben keramični detajl?",
+      "contactText2a": "Stopite v stik z mano!",
+      "contactText2b": "Z veseljem se bom pogovoril z vami o vaših željah in idejah ter vam pripravil neobvezujočo ponudbo.",
+      "processTitle": "Kako poteka sodelovanje",
+      "mapNote": "Delam po vsej Gorenjski. Za delo zunaj regije me pokličite.",
+      "bandA": "Imate projekt?",
+      "bandB": "Pogovorimo se.",
+      "bandText": "Pokličite me ali mi pošljite kratek opis in fotografije. Pripravil vam bom neobvezujočo ponudbo.",
+      "ctaQuote": "Zahtevajte ponudbo",
+      "about": "Sem Roman Urek. Polagam keramične ploščice v notranjih in zunanjih prostorih ter prenavljam kopalnice. Delam v Gorenjski regiji, pri vsakem projektu pa mi veliko pomenijo dogovorjeni roki, natančna izvedba in pozornost do detajlov.",
+      "values1Title": "Profesionalnost",
+      "values1Text": "Strokovno delo in odgovoren pristop.",
+      "values2Title": "Zanesljivost",
+      "values2Text": "Spoštovanje dogovorjenih rokov in zaupanja vredno sodelovanje.",
+      "values3Title": "Preciznost",
+      "values3Text": "Pozornost do detajlov in kakovostna izvedba.",
+      "steps1Title": "Povpraševanje",
+      "steps1Text": "Pokličite me ali mi pošljite kratek opis in fotografije prostora.",
+      "steps2Title": "Ogled in dogovor",
+      "steps2Text": "Ogledam si prostor, skupaj izberemo material in določimo obseg ter rok. Prejmete neobvezujočo ponudbo.",
+      "steps3Title": "Izvedba",
+      "steps3Text": "Delo opravim v dogovorjenem roku, natančno in čisto.",
+      "steps4Title": "Predaja",
+      "steps4Text": "Skupaj pregledamo opravljeno delo. Odgovorim tudi na vaša vprašanja.",
+      "decorText": "Imate zamisel za keramični detajl? Pošljite mi fotografijo ali skico in skupaj bomo raziskali možnosti.",
+      "decorCta": "Pogovorimo se o vaši zamisli"
+    },
+    "en": {
+      "heroTitle": "Tiling services",
+      "heroText": "I install ceramic tiles indoors and outdoors, with precise workmanship and attention to detail. You can count on a professional approach and reliable work.",
+      "heroCta": "Contact me for a quote",
+      "motto": "Precision in every tile",
+      "contactEyebrow": "Contact me",
+      "contactTitle": "Request a quote",
+      "contactText1": "Planning tile work, a bathroom renovation or a decorative ceramic detail?",
+      "contactText2a": "Get in touch!",
+      "contactText2b": "I’d be happy to discuss your plans and prepare a no-obligation quote.",
+      "processTitle": "How it works",
+      "mapNote": "I work throughout Gorenjska. For work outside the region, please call me.",
+      "bandA": "Have a project?",
+      "bandB": "Let’s talk.",
+      "bandText": "Call me or send a short description and photos. I’ll prepare a no-obligation quote.",
+      "ctaQuote": "Request a quote",
+      "about": "I’m Roman Urek. I install ceramic tiles indoors and outdoors and renovate bathrooms. I work in the Gorenjska region and focus on keeping to agreed deadlines, working precisely and paying attention to detail.",
+      "values1Title": "Professionalism",
+      "values1Text": "Expert work and a responsible approach.",
+      "values2Title": "Reliability",
+      "values2Text": "I meet agreed deadlines and keep my commitments.",
+      "values3Title": "Precision",
+      "values3Text": "Attention to detail and high-quality results.",
+      "steps1Title": "Enquiry",
+      "steps1Text": "Call me or send a short description and photos of the space.",
+      "steps2Title": "Visit & agreement",
+      "steps2Text": "I visit the site, then we choose materials and agree on the scope and timing. You’ll receive a no-obligation quote.",
+      "steps3Title": "The work",
+      "steps3Text": "I complete the work on schedule, with care, and leave the site clean.",
+      "steps4Title": "Handover",
+      "steps4Text": "We inspect the finished work together and I answer any questions.",
+      "decorText": "Have an idea for a decorative ceramic detail? Send me a photo or a sketch and we can talk through what’s possible.",
+      "decorCta": "Discuss your idea"
+    }
+  },
+  "sections": {
+    "process": true,
+    "about": true,
+    "aboutPhoto": false,
+    "values": true,
+    "map": true,
+    "galleryFilters": false
+  },
+  "services": [
+    {
+      "key": "ceramic",
+      "sl": "Polaganje keramičnih ploščic",
+      "en": "Ceramic tile installation",
+      "visible": true
+    },
+    {
+      "key": "large",
+      "sl": "Polaganje ploščic velikega formata",
+      "en": "Large-format tile installation",
+      "visible": true
+    },
+    {
+      "key": "stairs",
+      "sl": "Polaganje ploščic na stopnicah",
+      "en": "Staircase tiling",
+      "visible": true
+    },
+    {
+      "key": "custom",
+      "sl": "Dekorativna keramika",
+      "en": "Decorative ceramics",
+      "visible": true
+    },
+    {
+      "key": "terrace",
+      "sl": "Polaganje ploščic na terasah in balkonih",
+      "en": "Tiling for terraces and balconies",
+      "visible": true
+    },
+    {
+      "key": "bath",
+      "sl": "Prenova kopalnic",
+      "en": "Bathroom renovations",
+      "visible": true
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "ext_resources": [
+    {
+      "id": "logo",
+      "uuid": "f29f55b7-5787-473c-89e6-18caa1734d85"
+    },
+    {
+      "id": "https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js",
+      "uuid": "d0c1ac55-3ee6-490e-bfad-2b09ef192ac8"
+    },
+    {
+      "id": "https://unpkg.com/react@18.3.1/umd/react.production.min.js",
+      "uuid": "645ce1dd-ecb0-4661-b811-ed0426bfc7e9"
+    },
+    {
+      "id": "landingReference",
+      "uuid": "5266131d-3c44-4283-a2da-9180bce07669"
+    },
+    {
+      "id": "decorMaterial",
+      "uuid": "26c20922-043e-44de-afdc-73267e2131ac"
+    }
+  ],
+  "page_order": [],
+  "manifest": {
+    "f29f55b7-5787-473c-89e6-18caa1734d85": {
+      "mime": "image/png",
+      "compressed": false,
+      "source": "bdfbd665f4ab817d.png"
+    },
+    "49b85cd6-98cb-46d6-9832-fc55648b36b3": {
+      "mime": "text/javascript",
+      "compressed": true,
+      "source": "8fe7df74405f3c55.js"
+    },
+    "bd3ba7f2-a9b3-4996-ba7e-e849c7afd6cf": {
+      "mime": "text/javascript",
+      "compressed": true,
+      "source": "fff26d081c8d9d60.js"
+    },
+    "d0c1ac55-3ee6-490e-bfad-2b09ef192ac8": {
+      "mime": "text/javascript",
+      "compressed": true,
+      "source": "35f4f974f4b2bcd4.js"
+    },
+    "645ce1dd-ecb0-4661-b811-ed0426bfc7e9": {
+      "mime": "text/javascript",
+      "compressed": true,
+      "source": "d949f1c3687aedad.js"
+    },
+    "14805eb7-9250-4c78-966a-79f20d477886": {
+      "mime": "font/woff2",
+      "compressed": false,
+      "source": "744830a0e77dd14d.woff2"
+    },
+    "b81d1cbb-7a7e-48ca-a835-853b6e5a517d": {
+      "mime": "font/woff2",
+      "compressed": false,
+      "source": "0b00fbd6edcc84cd.woff2"
+    },
+    "0a22a303-9a4a-43d0-a495-b12038d2b91b": {
+      "mime": "font/woff2",
+      "compressed": false,
+      "source": "9e2672d100bc36a3.woff2"
+    },
+    "7bbea090-9184-4884-99b7-5ae4c1758888": {
+      "mime": "font/woff2",
+      "compressed": false,
+      "source": "920711de9ae96c18.woff2"
+    },
+    "249fe15c-96da-4ca2-8222-049b42b86a6a": {
+      "mime": "font/woff2",
+      "compressed": false,
+      "source": "6438d7b8ea9c7c39.woff2"
+    },
+    "4834da34-43eb-4c34-8c0d-4b35b785614a": {
+      "mime": "image/svg+xml",
+      "compressed": true,
+      "source": "fa9852b291011f53.svg"
+    },
+    "5266131d-3c44-4283-a2da-9180bce07669": {
+      "mime": "image/jpeg",
+      "compressed": false,
+      "source": "729aed873937d770.jpg"
+    },
+    "26c20922-043e-44de-afdc-73267e2131ac": {
+      "mime": "image/webp",
+      "compressed": false,
+      "source": "decor-material.webp"
+    }
+  }
+}
