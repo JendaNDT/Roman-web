@@ -13,6 +13,7 @@ from production_web import adapt_web
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / 'src'
 OUT = ROOT / 'dist'
+STYLES = ('web-fonts', 'web-layout')
 TEXT = {
     'sl': ('Mr. Keramika | Keramičarske storitve v Gorenjski',
            'Polaganje keramičnih ploščic in prenova kopalnic v Gorenjski.',
@@ -76,6 +77,9 @@ def render(template, recipe, content, lang, tally_id, origin):
     result = result[:start] + contact(tally_id, lang) + '\n' + result[finish:]
     assets = {identifier: '/assets/' + entry['source'] for identifier, entry in recipe['manifest'].items()}
     resources = {x['id']: assets[x['uuid']] for x in recipe['ext_resources']}
+    for style in STYLES:
+        result = replace_once(result, f'<!-- @stylesheet:{style} -->',
+                              f'<link rel="stylesheet" href="/assets/{style}.css">')
     for identifier, url in assets.items():
         result = result.replace(identifier, url)
     boot = '<script>window.__resources = ' + pack(resources) + '; window.__mrkProduction = ' + pack({'lang': lang, 'content': content}) + ';</script>'
@@ -109,6 +113,11 @@ def main():
         shutil.rmtree(OUT)
     (OUT / 'en').mkdir(parents=True)
     (OUT / 'assets').mkdir()
+    for style in STYLES:
+        css = (SRC / f'{style}.css').read_text(encoding='utf-8')
+        for identifier, entry in recipe['manifest'].items():
+            css = css.replace(identifier, '/assets/' + entry['source'])
+        (OUT / 'assets' / f'{style}.css').write_text(css, encoding='utf-8')
     for entry in recipe['manifest'].values():
         shutil.copy2(SRC / 'assets' / entry['source'], OUT / 'assets')
     for folder in (OUT, OUT / 'en'):

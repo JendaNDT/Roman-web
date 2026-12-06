@@ -21,6 +21,12 @@ def pack(data):
 
 def template(name, public):
     html = (SOURCE / (name + '.html')).read_text(encoding='utf-8')
+    if name == 'web':
+        for name_css in ('web-fonts', 'web-layout'):
+            marker = f'<!-- @stylesheet:{name_css} -->'
+            assert html.count(marker) == 1, marker
+            css = (SOURCE / f'{name_css}.css').read_text(encoding='utf-8')
+            html = html.replace(marker, f'<style>{css}</style>')
     if '/* @demo-model */' in html:
         model = (SOURCE / 'demo-model.js').read_text(encoding='utf-8')
         defaults = json.loads((SOURCE / 'defaults.json').read_text(encoding='utf-8'))
