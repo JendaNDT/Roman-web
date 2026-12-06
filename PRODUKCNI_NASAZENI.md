@@ -1,0 +1,68 @@
+# Mr. Keramika: z prototypu do produkce
+
+**Projekt:** [JendaNDT/Roman-web](https://github.com/JendaNDT/Roman-web)  
+**Rozhodnutí k 6. 12. 2026:** Netlify Free pro veřejný web, Tally Free pro poptávky. Stávající doména zůstane u svého registrátora. Tento dokument je návod, ne potvrzení, že web už běží.
+
+## 1. Co se spustí
+
+Veřejný web zachová vzhled, mobilní rozložení, slovinštinu a angličtinu, služby, galerii a kontakty. Návštěvník vyplní poptávku přímo na webu a může přiložit více fotek. Roman dostane e-mail a poptávku najde také v přehledu Tally. Bez měsíčního paušálu za hosting nebo formulář, pokud použití zůstane v podmínkách bezplatných tarifů. Stávající náklady na doménu tím nezanikají.
+
+| Součást | Řešení | Co hlídat |
+| --- | --- | --- |
+| Web | GitHub → Netlify Free → vlastní doména s HTTPS | Bezplatný tarif je použitelný komerčně, ale při vyčerpání kreditů může Netlify web pozastavit. Zapnout upozornění na využití a po spuštění ověřit čerpání. |
+| Formulář | Tally Free, vložený přímo do příslušné jazykové stránky | Více souborů bez registrace návštěvníka, do 10 MB **na soubor**, ne na celou poptávku. Platí pravidla přiměřeného využití. Na Free zůstává značka Tally. |
+| Doručení | E-mailová upozornění na Romanův účet + přehled Submissions | Přílohy přicházejí jako odkazy, nikoli soubory v e-mailu. Před spuštěním vyzkoušet přístup k odkazům z Romanova účtu. |
+| Admin | Zůstane jako lokální ukázka | Změny v prototypu se ukládají jen v prohlížeči. Nejde o přihlášenou správu produkčního webu. |
+
+### Proč ne ostatní varianty
+
+- **Vercel:** JendaWeb používá Vercel pro web a Formspree pro textový kontakt. Stejná architektura dává smysl, ale Romanův veřejný web nabízí placené služby. Vercel Hobby je určen pro osobní nekomerční použití. Pro stojí 20 USD měsíčně bez daně podle ceníku a nepřekoná limit 4,5 MB běžné funkce. Větší soubory by potřebovaly přímé nahrávání do úložiště.
+- **Netlify Forms:** nejjednodušší řešení v jedné službě, ale limit 8 MB platí pro celou poptávku. Na více fotek v původní kvalitě je to málo.
+- **Cloudflare Pages:** dobrá záloha, pokud začnou vadit kredity Netlify. Statické soubory mají zdarma neomezené požadavky; formulář Tally by mohl zůstat. U kořenové domény ověřit požadavky na DNS, zejména změnu nameserverů, než se k migraci přistoupí.
+
+## 2. Příprava formuláře v Tally
+
+1. **Vlastníkem bude Roman.** Použít jeho firemní účet a ověřit, že do něj má přístup. Bezplatná upozornění míří výchozím nastavením na e-mail vlastníka, proto nezakládat ostrý formulář pod cizím účtem.
+2. **Připravit dva formuláře**, slovinský a anglický, pod stejným účtem. Pole: jméno, e-mail, volitelný telefon, popis zakázky a volitelné fotky/PDF. Povinné údaje označit a po odeslání zobrazit potvrzení v příslušném jazyce. Poptávky z obou variant mají chodit stejnému příjemci.
+3. **Zapnout vícenásobné nahrávání.** Povolit JPG, JPEG, PNG a PDF, maximálně 10 MB na soubor. Pokud editor dovolí, nastavit nejvýš osm souborů jako v ukázce. Původních 15 MB dohromady bylo omezení prototypu. U nového formuláře ho nepřepisovat jako skutečný limit, pokud není vynucený. Ověřit chování nad nastaveným počtem a velikostí.
+4. **Zapnout Self email notifications** v obou formulářích. Ověřit, že zpráva skutečně přijde Romanovi a že se poptávka uloží do `Submissions`. Roman nemá přeposílat odkazy na klientské fotky mimo oprávněný okruh.
+5. **Přidat odkaz na informace o soukromí**, vysvětlit účel příloh a požádat návštěvníka, ať neposílá zbytečné osobní údaje. S Romanem určit, jak dlouho poptávky a fotky potřebuje a kdo je bude mazat. Na Free se s automatickým mazáním nepočítá. Ověřit smluvní podmínky zpracování u služeb před spuštěním. Při spamu zvážit ochranu, kterou Tally nabízí, a ověřit její chování na mobilu.
+
+## 3. Připravit produkční export v repozitáři
+
+Pracovat mimo `main`, dokud není produkční verze ověřená. Prototyp a jeho soubory ponechat. Dnes jsou hlavní podklady v `src/`, náhledy vyrábí `tools/build_demo.py` a lokální `contact_server.py` pouze ověřuje data. Nic nedoručuje a nemá se nasazovat jako produkční server. Také samotný soubor `Mr Keramika - web.html` je ještě demo.
+
+- Založit samostatný produkční výstup, například `dist/`. Jeho `index.html` otevře slovinskou verzi; `/en/` anglickou. Pokud budou jazykové stránky dostupné pod vlastními URL, doplnit odpovídající `lang`, přepínač jazyků, kanonické URL a `hreflang`. Na obou zkontrolovat sekce a funkčnost kontaktů.
+- Převzít veřejnou verzi bez Adminu. V produkčním exportu odstranit demo formulář a místo něj vložit příslušný Tally formulář. Zachovat telefon a e-mail jako záložní cestu. Pro případ, že vložený formulář nepůjde zobrazit, přidat viditelný odkaz **Otevřít formulář** v příslušném jazyce.
+- Ponechat galerii a schválené fotografie; ověřit, že jde o skutečné podklady a Roman souhlasí s jejich zveřejněním. Doplnit a ověřit obchodní údaje, kontakty a odkaz na soukromí. Nepublikovat zkušební poptávky, neveřejné fotky ani exporty administrace.
+- V produkci nahradit popis ukázky skutečným popisem firmy. Odstranit `noindex` v produkčním výstupu, ne v prototypu. Aktuální generátor dává `noindex,nofollow` do obalu a šablona `src/web.html` jej obsahuje také: zkontrolovat oba výskyty i případnou HTTP hlavičku. Náhled před spuštěním neindexovat.
+- Formulář vyzkoušet v reálně servírované HTTPS stránce. Pokud web používá vlastní pravidla zabezpečení obsahu, povolit jen potřebné zdroje Tally podle jeho instrukcí. Nepřidávat do GitHubu hesla, přihlašovací údaje ani data zákazníků.
+
+## 4. Netlify, testovací adresa a vlastní doména
+
+1. V Netlify použít **Import an existing project** a vybrat `JendaNDT/Roman-web`. Pro produkci počítat s větví `main` po kontrole změn. Nastavit publikovanou složku na `dist` (ne kořen repozitáře) a příkaz, který ji skutečně vytvoří. Pokud se hotový výstup verzoval, příkaz není nutný. Nevystavovat celý repozitář.
+2. Nejprve ověřit náhled sestavení na adrese od Netlify. Zkušební poptávku poslat s výslovně fiktivními daty; zkontrolovat doručení, přehled Tally a otevření souborů. Pak zkušební záznam smazat.
+3. Až po úspěšné zkoušce přidat existující doménu v **Domain management → Production domains**. U současného správce DNS upravit pouze webové záznamy pro hlavní doménu a `www` podle hodnot, které zobrazuje konkrétní projekt v Netlify pod **Pending DNS verification**. Nekopírovat DNS z JendaWebu, hodnoty se mohou lišit.
+4. Před úpravou uložit původní DNS hodnoty. **Neměnit MX ani související TXT záznamy pro e-mail** (SPF, DKIM, DMARC). Na Netlify zvolit hlavní variantu domény, druhou na ni přesměrovat a počkat na ověření DNS a HTTPS. Doba změny DNS není garantovaná.
+5. Zopakovat test přímo na finální doméně. Starý web, pokud nějaký běží, nemaž, dokud nový neprojde ověřením. Pro návrat použít předchozí funkční deploy v Netlify; při problému s přesměrováním domény obnovit dřívější webové DNS záznamy.
+
+## 5. Kontrola před předáním
+
+- [ ] Hlavní doména i `www` vedou na správný web přes HTTPS; původní e-mail funguje.
+- [ ] Slovinská i anglická verze fungují na telefonu i počítači, včetně galerie, telefonu a e-mailu.
+- [ ] Z obou jazykových verzí přišla testovací poptávka do Romanova e-mailu i do Tally.
+- [ ] Z mobilu šlo přidat několik fotek, dohromady víc než 8 MB při dodržení limitu na soubor. Roman je opravdu otevřel. Jedna příliš velká nebo nepovolená příloha vyvolá srozumitelnou chybu.
+- [ ] Potvrzení se zobrazí jen po úspěšném odeslání; při výpadku zůstane možnost zavolat nebo napsat.
+- [ ] Na veřejném webu není prototypová administrace ani demo formulář. Indexace je povolená jen tam, kde má být.
+- [ ] Roman má přístup k formulářům, ví, kde obnovit poptávku bez e-mailu a jak smazat staré či testovací záznamy.
+- [ ] Jan a Roman vědí, kdo sleduje kredity Netlify a kdo udržuje doménu, obsah a formulář.
+
+**Dokončeno je až po potvrzení doručení na ostré doméně, ne po úspěšném nahrání souborů.**
+
+## Zdroje
+
+- Netlify: [komerční použití Free](https://www.netlify.com/blog/introducing-netlify-free-plan/) · [tarify](https://www.netlify.com/pricing/) · [připojení existující domény](https://docs.netlify.com/manage/domains/configure-domains/configure-external-dns/) · [chování po vyčerpání kreditů](https://docs.netlify.com/manage/accounts-and-billing/billing/resume-paused-projects/) · [limit Netlify Forms](https://docs.netlify.com/manage/forms/setup/)
+- Tally: [přílohy](https://tally.so/help/file-uploads) · [vložení formuláře](https://tally.so/help/embed-your-form) · [upozornění e-mailem](https://tally.so/help/self-email-notifications) · [práce s poptávkami](https://tally.so/help/form-submissions) · [zpracování údajů](https://tally.so/help/data-processing-agreement)
+- Vercel: [pravidla Hobby](https://vercel.com/docs/limits/fair-use-guidelines#commercial-usage) · [ceny](https://vercel.com/pricing) · [limity funkcí](https://vercel.com/docs/functions/limitations)
+- Cloudflare: [statické požadavky](https://developers.cloudflare.com/pages/functions/pricing/) · [vlastní domény](https://developers.cloudflare.com/pages/configuration/custom-domains/)
+- JendaWeb: [Vercel konfigurace](https://github.com/JendaNDT/JendaWeb/blob/main/vercel.json) · [dokumentace kontaktního formuláře](https://github.com/JendaNDT/JendaWeb/blob/main/SUPABASE_BACKEND.md)
