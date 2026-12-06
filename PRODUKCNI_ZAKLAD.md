@@ -33,7 +33,7 @@
 
 ## Nastavení sestavení (Netlify)
 
-- `site-config.json` musí obsahovat adresu a veřejný klíč Supabase, jinak ostré sestavení (`--require-live-config`) selže.
+- `SUPABASE_URL` a `SUPABASE_ANON_KEY` (veřejný klíč) z Romanova projektu Supabase, nastavené v Netlify. Místo toho je lze zapsat do `site-config.json`. Bez nich ostré sestavení (`--require-live-config`) selže.
 - `TALLY_FORM_SL`, `TALLY_FORM_EN`: identifikátory formulářů Tally. Dokud nejsou hotové, lze dočasně nastavit `ALLOW_CONTACT_ONLY=1`; web pak ukáže telefon a e-mail místo formuláře.
 - `SITE_ORIGIN`: finální adresa, např. `https://mrkeramika.si`. Bez ní se použije hlavní adresa webu na Netlify.
 

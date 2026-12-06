@@ -14,9 +14,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Read published content
+        env:
+          VAR_URL: ${{ vars.SUPABASE_URL }}
+          VAR_KEY: ${{ vars.SUPABASE_ANON_KEY }}
         run: |
-          URL=$(jq -r '.supabaseUrl' site-config.json)
-          KEY=$(jq -r '.supabaseAnonKey' site-config.json)
+          URL=${VAR_URL:-$(jq -r '.supabaseUrl' site-config.json)}
+          KEY=${VAR_KEY:-$(jq -r '.supabaseAnonKey' site-config.json)}
           if [ -z "$URL" ] || [ -z "$KEY" ]; then echo "Supabase not configured yet."; exit 0; fi
           curl --fail --silent --show-error -o /dev/null \
             -H "apikey: $KEY" -H "Authorization: Bearer $KEY" \
