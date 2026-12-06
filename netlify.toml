@@ -1,0 +1,28 @@
+[build]
+  command = "python3 tools/build_production.py --require-live-config"
+  publish = "dist"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Public pages must not be shown inside other websites.
+[[headers]]
+  for = "/"
+  [headers.values]
+    X-Frame-Options = "DENY"
+
+[[headers]]
+  for = "/en/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+
+# Administration: not for search engines, never cached, only framed by itself.
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    X-Frame-Options = "SAMEORIGIN"
+    Cache-Control = "no-cache"

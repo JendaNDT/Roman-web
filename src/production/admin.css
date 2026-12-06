@@ -1,0 +1,38 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #0D1B24; color: #0D1B24; font-family: Montserrat, system-ui, sans-serif; }
+.mrk-app { min-height: 100%; }
+.mrk-center {
+  min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px 16px;
+  background-color: #0D1B24;
+  background-image: linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+.mrk-card { width: 100%; max-width: 400px; background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,.35); }
+.mrk-card-head { background: #0D1B24; padding: 24px; display: flex; justify-content: center; border-bottom: 4px solid #00C2E6; }
+.mrk-card-head img { height: 96px; width: auto; display: block; }
+.mrk-card-body { padding: 28px; display: flex; flex-direction: column; gap: 14px; }
+.mrk-card h1 { font-size: 22px; font-weight: 800; margin: 0; }
+.mrk-card p { margin: 0; line-height: 1.5; color: #4A5862; }
+.mrk-card label { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 14px; }
+.mrk-card input { font: inherit; font-weight: 400; font-size: 16px; padding: 12px; border: 1px solid #B9C6CD; border-radius: 6px; }
+.mrk-card input:focus-visible, .mrk-button:focus-visible, .mrk-link:focus-visible { outline: 3px solid #00C2E6; outline-offset: 2px; }
+.mrk-button { border: 0; cursor: pointer; background: #00C2E6; color: #0D1B24; font: inherit; font-weight: 700; font-size: 16px; padding: 14px; border-radius: 6px; min-height: 50px; }
+.mrk-button:hover { background: #33D1EE; }
+.mrk-button[disabled] { opacity: .6; cursor: default; }
+.mrk-link { background: none; border: 0; padding: 0; font: inherit; font-size: 14px; color: #00698A; text-decoration: underline; cursor: pointer; align-self: flex-start; }
+.mrk-error { color: #B3261E !important; font-weight: 600; }
+.mrk-ok { color: #1E7A3C !important; font-weight: 600; }
+.mrk-muted { color: #9AA3AD; }
+.mrk-langs { display: flex; gap: 6px; justify-content: center; }
+.mrk-langs button { border: 1px solid #B9C6CD; background: #fff; border-radius: 4px; padding: 4px 8px; font: inherit; font-size: 12px; font-weight: 700; cursor: pointer; }
+.mrk-langs button[aria-pressed="true"] { background: #0D1B24; color: #fff; border-color: #0D1B24; }
+
+.mrk-editor { display: flex; flex-direction: column; height: 100vh; }
+.mrk-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 8px 16px; background: #0D1B24; color: #E3F0F4; font-size: 14px; border-bottom: 3px solid #00C2E6; }
+.mrk-bar strong { color: #fff; }
+.mrk-status { flex: 1 1 260px; min-width: 0; }
+.mrk-status[data-state="dirty"] { color: #FFD27A; font-weight: 600; }
+.mrk-status[data-state="error"] { color: #FF9C94; font-weight: 600; }
+.mrk-bar .mrk-button { min-height: 38px; padding: 8px 14px; font-size: 14px; }
+.mrk-bar a, .mrk-bar .mrk-plain { color: #EDF7FA; font-size: 14px; text-decoration: underline; background: none; border: 0; cursor: pointer; font-family: inherit; padding: 0; }
+.mrk-frame { flex: 1; width: 100%; border: 0; background: #fff; }
