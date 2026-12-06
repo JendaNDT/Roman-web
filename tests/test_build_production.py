@@ -42,5 +42,37 @@ class ProductionBuildTests(unittest.TestCase):
         self.assertNotIn('</script>', build.pack({'a': '</script>'}))
 
 
+class AdminBuildTests(unittest.TestCase):
+    config = {'supabaseUrl': 'https://abcdefgh.supabase.co', 'supabaseAnonKey': 'sb_publishable_example123456', 'bucket': 'media'}
+
+    @classmethod
+    def setUpClass(cls):
+        cls.defaults = json.loads((ROOT / 'src/defaults.json').read_text())
+        cls.files, _ = build.admin_files(cls.config, cls.defaults)
+
+    def test_editor_is_hidden_from_search_and_talks_only_to_own_origin(self):
+        editor = self.files['editor.html']
+        self.assertIn('<meta name="robots" content="noindex,nofollow">', editor)
+        self.assertNotIn(", '*');", editor)
+        self.assertIn("window.location.replace('/admin/')", editor)
+        self.assertIn('https://abcdefgh.supabase.co/storage/v1/object/public/media/', editor)
+        self.assertNotIn('/* @demo-model */', editor)
+        self.assertIn('Shranjene spremembe so osnutek.', editor)
+
+    def test_host_contains_public_settings_only(self):
+        host = self.files['admin.js']
+        self.assertIn('sb_publishable_example123456', host)
+        self.assertNotIn('/* @config */', host)
+        self.assertNotIn('/* @migrations */', host)
+        self.assertIn('function updateDefaultTranslations', host)
+        self.assertIn('noindex', self.files['index.html'])
+
+    def test_public_runtime_contains_filter_for_unpublished_photos(self):
+        runtime = build.runtime_script(self.config, self.defaults)
+        self.assertIn('function publicSite(site)', runtime)
+        self.assertIn('project.published', runtime)
+        self.assertNotIn('/* @public-site */', runtime)
+
+
 if __name__ == '__main__':
     unittest.main()

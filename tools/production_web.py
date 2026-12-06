@@ -14,13 +14,13 @@ def adapt_web(source):
     source = source.replace(old, new, 1)
 
     old = "    };\n    window.addEventListener('message', this.onSiteMessage);\n    window.parent.postMessage({ mrkSite: 'request' }, '*');\n    const el = this.rootRef.current;\n"
-    new = "    };\n    if (window.__mrkProduction) {\n      this.loadedInitialRoute = true;\n      this.onProductionRoute = () => this.loadRoute(window.location.hash || '#' + window.__mrkProduction.lang, { focus: false });\n      window.addEventListener('popstate', this.onProductionRoute);\n      this.onProductionRoute();\n    } else {\n      window.addEventListener('message', this.onSiteMessage);\n      window.parent.postMessage({ mrkSite: 'request' }, '*');\n    }\n    const el = this.rootRef.current;\n"
+    new = "    };\n    if (window.__mrkProduction) {\n      this.onProductionContent = event => {\n        const first = !this.receivedProductionContent;\n        this.receivedProductionContent = true;\n        if (first) this.loadedInitialRoute = false;\n        this.onSiteMessage({ source: window.parent, data: { mrkSite: 'state', site: event.detail, ...(first ? { route: window.location.hash || '#' + window.__mrkProduction.lang } : {}) } });\n      };\n      window.addEventListener('mrk-content', this.onProductionContent);\n      if (window.__mrkProduction.latest) this.onProductionContent({ detail: window.__mrkProduction.latest });\n      this.loadedInitialRoute = true;\n      this.onProductionRoute = () => this.loadRoute(window.location.hash || '#' + window.__mrkProduction.lang, { focus: false });\n      window.addEventListener('popstate', this.onProductionRoute);\n      this.onProductionRoute();\n    } else {\n      window.addEventListener('message', this.onSiteMessage);\n      window.parent.postMessage({ mrkSite: 'request' }, '*');\n    }\n    const el = this.rootRef.current;\n"
     if source.count(old) != 1:
         raise ValueError('Production adapter no longer matches web template: ' + old[:80])
     source = source.replace(old, new, 1)
 
     old = "    window.removeEventListener('message', this.onSiteMessage);\n    clearTimeout(this.enquiryTimer);\n"
-    new = "    window.removeEventListener('message', this.onSiteMessage);\n    if (this.onProductionRoute) window.removeEventListener('popstate', this.onProductionRoute);\n    clearTimeout(this.enquiryTimer);\n"
+    new = "    window.removeEventListener('message', this.onSiteMessage);\n    if (this.onProductionRoute) window.removeEventListener('popstate', this.onProductionRoute);\n    if (this.onProductionContent) window.removeEventListener('mrk-content', this.onProductionContent);\n    clearTimeout(this.enquiryTimer);\n"
     if source.count(old) != 1:
         raise ValueError('Production adapter no longer matches web template: ' + old[:80])
     source = source.replace(old, new, 1)

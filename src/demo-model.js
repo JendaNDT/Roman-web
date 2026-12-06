@@ -158,7 +158,16 @@ function validSetting(path, value, sample) {
   return true;
 }
 
+// Production admin: photos already stored in Supabase are kept as URLs.
+const MEDIA_BASE = typeof globalThis.__mrkMediaBase === 'string' ? globalThis.__mrkMediaBase : '';
+
+function validMediaUrl(value) {
+  return !!MEDIA_BASE && typeof value === 'string' && value.startsWith(MEDIA_BASE) &&
+    /^[0-9a-f]{64}\.(?:webp|jpg|png)$/.test(value.slice(MEDIA_BASE.length));
+}
+
 function validImageData(value) {
+  if (validMediaUrl(value)) return true;
   return typeof value === 'string' && value.length <= 14_000_000 &&
     /^data:image\/(?:png|jpe?g|webp);base64,[a-z0-9+/]+=*$/i.test(value);
 }
